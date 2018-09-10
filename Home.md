@@ -1,0 +1,13 @@
+## Welcome to the SunoikisisDC-2018-2019 wiki!
+
+* [SunoikisisDC Google+ Community](https://plus.google.com/communities/111554347732292682282)
+* [SunoikisisDC Google Group](https://groups.google.com/forum/#!forum/sunoikisisdc)
+* [SunoikisisDC YouTube Channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw)
+
+***
+## SunoikisisDC 2018-2019 Courses (Fall 2018 and Spring 2019)
+
+* Fall 2018: Sunoikisis DCH (chaired by Valeria Vitale)
+* [Spring - Summer 2019: Sunoikisis Digital Classics (chaired by Monica Berti, Gabriel Bodard, and Marja Vierros)
+
+
