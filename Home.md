@@ -8,6 +8,6 @@
 ## SunoikisisDC 2018-2019 Courses (Fall 2018 and Spring 2019)
 
 * Fall 2018: Sunoikisis DCH (chaired by Valeria Vitale)
-* [Spring - Summer 2019: Sunoikisis Digital Classics (chaired by Monica Berti, Gabriel Bodard, and Marja Vierros)
+* Spring - Summer 2019: Sunoikisis Digital Classics (chaired by Monica Berti, Gabriel Bodard, and Marja Vierros)
 
 
