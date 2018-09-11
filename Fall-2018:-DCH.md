@@ -10,4 +10,4 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 6. Nov. 8 Linked Open Data for Cultural Heritage (Gabriel Bodard, Hugh Cayless, Tom Elliott, Jonathan Prag, Valeria Vitale)
 7. Nov. 15 3D modelling and texturing (Thomas Flynn, Rachel Opitz, Valeria Vitale)
 8. Nov. 22 Social Network Analysis (Tom Brughmans)
-9. Nov. 29 Copyright and Open Access in Digital Cultural Heritage (Gabriel Bodard, Andrea Wallace)
+9. Nov. 29 Copyright and Open Access for Digital Cultural Heritage (Gabriel Bodard, Andrea Wallace)
