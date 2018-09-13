@@ -7,8 +7,12 @@
 **Slides**: 
 
 ### Outline
-
-...
+*Welcome and Introduction to SunoikisisDC
+*Introduction to Digital Approaches to Cultural Heritage
+*Historical Digital Gazetteers: what are they and what is their role
+*The World Historical Gazetteer Project
+*The Pleiades Gazetteer of the Ancient World
+*From settlements to buildings: Urban Gazetteers
 
 ### Required readings
 
