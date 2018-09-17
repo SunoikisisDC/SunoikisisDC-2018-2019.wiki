@@ -2,7 +2,7 @@
 
 All common sessions may be followed on the [SunoikisisDC YouTube channel](https://www.youtube.com/channel/UCjwSzxMtwDaPu6JvG1GquOw): **Thursdays 16:00-17:15 GMT**
 
-1. Oct. 3. [Historical Digital Gazetteers](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Session-1.-Historical-Digital-Gazetteers) (Ruth Mostern, Valeria Vitale)
+1. Oct. 3. [Historical Digital Gazetteers](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Session-1.-Historical-Digital-Gazetteers) (Jeffrey Becker, Ruth Mostern, Valeria Vitale)
 2. Oct. 11. [Creating and visualising geo-annotations](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Session-2.-Creating-and-visualising-geo-annotations) (Elton Barker, Gethin Rees, Valeria Vitale)
 3. Oct. 18. [3D imaging and printing: documenting and reproducing cultural heritage artefacts](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Session-3.-3D-imaging-and-printing:-documenting-and-reproducing-cultural-heritage-artefacts) (Gabriel Bodard, Valeria Vitale, Will Wootton)
 4. Oct. 25. Geographic Information System: querying geo-data (Leonard Bruckner, Leif Isaksen, Adina Puscasu)
