@@ -22,7 +22,7 @@
 * Rainer Simon, Elton Barker, et al. (2015). “Linking early geospatial documents, one place at a time: annotation of geographic documents with Recogito.” e-Perimetron, 10.2, pp. 49–59. Available: http://oro.open.ac.uk/43613/1/Simon_et_al.pdf
 * Ryan Horne, “Beyond Maps as Images at the Ancient World Mapping Center”, ISAW Papers 7.9 (2014). Available: http://dlib.nyu.edu/awdl/isaw/isaw-papers/7/horne/
 
-###Essay title
+### Essay title
 Discuss how spatial annotations may change the study and understanding of an historical source, and what is the benefit of sharing such annotations in a standard format.
 
 ### Exercise
