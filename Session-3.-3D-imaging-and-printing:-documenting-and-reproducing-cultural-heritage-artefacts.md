@@ -15,13 +15,16 @@
 
 ### Required readings
 
-(2, open access articles/chapters)
+* Bonacchi, C. et al. (2014). "Crowd-sourced Archaeological Research: The MicroPasts Project." _Archaeology International_ 17, pp. 61–68. Available: http://doi.org/10.5334/ai.1705
 
-* ...
+* Jentery Sayers, Devon Elliot, et al. (2016). "Between Bits and Atoms: Physical Computing and Desktop Fabrication in the Humanities." In _A New Companion to Digital Humanities_, ed. Schreibman, Siemens, Unsworth. Available: http://onlinelibrary.wiley.com/doi/10.1002/9781118680605.ch1/pdf
 
 ### Further reading
 
+* Tarte, S M. 2016. "Of Features and Models: A Reflexive Account of Interdisciplinarity across Image Processing, Papyrology, and Trauma Surgery." In: Bodard, G & Romanello, M (eds.) _Digital Classics Outside the Echo-Chamber: Teaching, Knowledge Exchange & Public Engagement_, Pp. 103–120. London: Ubiquity Press. Available: <http://dx.doi.org/10.5334/bat.g>
+* Wulff, R., Sedlazeck, A., & Koch, R. (2009). "3d reconstruction of archaeological trenches from photographs." In _2nd Scientific Computing and Cultural Heritage workshop_ (SCCH09), Heidelberg, Germany, November (pp. 16-18). Available: https://www.geomar.de/fileadmin/personal/fb2/mg/ajordt/3d_rec_from_photographs.pdf
+* David P. Smith (2016). "Active learning in the lecture theatre using 3D printed objects." _F1000Research_ 2016, 5:61. Available: https://dx.doi.org/10.12688%2Ff1000research.7632.2
 
 ### Exercise
 
-* ...
+Choose an object that meets the requirements explained in the tutorial (i.e. it is not transparent, glossy, repetitive etc...). Take a sufficient number of photos, according to the complexity of the object's shape (minimum 35, preferably more). Request a trial account for Agisoft Photoscan (http://www.agisoft.com), or use any other photogrammetry software of your choice to process the images. Produce a textured 3D model of your target.
