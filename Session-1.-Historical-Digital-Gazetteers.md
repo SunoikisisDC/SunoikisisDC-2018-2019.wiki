@@ -21,17 +21,18 @@ This seminar will briefly introduce the Digital Approaches to Cultural Heritage 
 
 ### Required readings
 
-(2, open access articles/chapters)
-
-* ...
+* Southall, H., Mostern, R., & Berman, M. L. (2011). On historical gazetteers. International Journal of Humanities and Arts Computing, 5(2), 127-145. (available https://www.euppublishing.com/doi/pdfplus/10.3366/ijhac.2011.0028)
+* R. Mostern & I. Johnson (2008) From named place to naming event: creating gazetteers for history, International Journal of Geographical Information Science, 22:10, 1091-1108. (Available https://www.tandfonline.com/doi/abs/10.1080/13658810701851438)
 
 ### Further reading
 
 * Berti, Monica (2015). "Sunoikisis DC - An International Consortium of Digital Classics Programmes." Digital Classicist London seminar (July 10, 2015). Available (video): <https://www.youtube.com/watch?v=zpBR0bb8gxk>
+* Goodchild, M. F., & Hill, L. L. (2008). Introduction to digital gazetteer research. International Journal of Geographical Information Science, 22(10), 1039-1044. (Available: https://www.tandfonline.com/doi/pdf/10.1080/13658810701850497)
 
 ### Other resources
 
 * Pleiades documentation https://pleiades.stoa.org/help
+* World-Historical Gazetteer agenda http://whgazetteer.org/
 * Map of Early Modern London (MoEML) documentation https://mapoflondon.uvic.ca/praxis.htm
 
 ### Exercise
