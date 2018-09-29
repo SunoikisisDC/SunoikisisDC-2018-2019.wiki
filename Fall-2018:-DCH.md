@@ -12,4 +12,4 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 8. Nov. 22. [Social Network Analysis](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Session-8.-Social-Network-Analysis) (Tom Brughmans)
 9. Nov. 29. [Copyright and Open Access for Digital Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Session-9.-Copyright-and-Open-Access-for-Digital-Cultural-Heritage) (Gabriel Bodard, Andrea Wallace)
 
-\* Except for October 3, which is a Wednesday
+\* Except for the first week (October 3, which is Wednesday)
