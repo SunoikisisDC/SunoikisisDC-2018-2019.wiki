@@ -42,3 +42,4 @@ This seminar will briefly introduce the Digital Approaches to Cultural Heritage 
 * Choose a major historical building and do some research about it. Gather at least 15 digital resources in any online repository that are related to your building of choice. They could be artefacts that used to decorate the building, representations of the building in paintings or engravings, mentions of it in historical tourist guides, architectural blue prints, modern and historical photographs etc... 
 
 ### Essay
+Discuss the specific challenges of an historical gazetteer.
