@@ -8,10 +8,10 @@
 
 ### Outline
 
-* Visualisations of ancient geodata: looking at ancient geographies
-* Case study: annotating Pausanias
-* Adding a spatial dimension to the study of history
-* Tutorial: Annotating digital texts and images with Recogito
+* Geo-visualisation of historical data.
+* Case study: annotating Pausanias.
+* A GLAM perspective on digital maps and other geo-historical resources.
+* Tutorial: Annotating digital texts and images with Recogito.
 
 ### Required readings
 
