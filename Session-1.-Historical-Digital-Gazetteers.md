@@ -2,7 +2,7 @@
 
 **Session coordinator**: Jeffrey Becker (Binghamton University), Ruth Mostern (University of Pittsburgh), Valeria Vitale (University of London)
 
-**YouTube link**: 
+**YouTube link**: https://youtu.be/IHSrICNuKh8
 
 **Slides**: 
 
