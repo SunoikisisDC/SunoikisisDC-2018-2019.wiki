@@ -2,7 +2,7 @@
 
 **Session coordinators**: Leonard Bruckner, Adina Puscasu (Cluj-Napoca), Leif Isaksen (Exeter)
 
-**YouTube link**: 
+**YouTube link**: https://youtu.be/JcD7RoyRkOU
 
 **Slides**: 
 
