@@ -1,10 +1,14 @@
 **Date**: Thursday, October 18, 2018, 16h00 (UK time)
 
-**Session coordinator**: Gabriel Bodard, Valeria Vitale (Institute of Classical Studies)
+**Session coordinators**: Gabriel Bodard, Valeria Vitale (University of London)
 
 **YouTube link**: 
 
 **Slides**: 
+
+### Summary
+
+This class will introduce 3D imaging, i.e. the process of creating three dimensional digital copies of existing objects; and will discuss the relationship of such models with the original pieces of cultural heritage. After presenting briefly the available technologies, we will focus on photogrammetry, and on how to create low cost 3D scans of objects processing a series of photographs. We will also introduce some of the technical background to 3D printing for cultural heritage, including the research value of designing and printing 3D objects, some pedagogical possibilities for handling 3D objects (especially when originals are not available). 
 
 ### Outline
 * Introduction to 3D imaging for Cultural Heritage
