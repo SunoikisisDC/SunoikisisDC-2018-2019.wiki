@@ -16,7 +16,7 @@
 ### Further reading
 
 * Kenneth E. Foote, Shannon Crum, and Natalia Vorotyntseva, "Cartographic Communication", The Geographer's Craft, 1995 (with subsequent revisions). Read the following sections:
-* * The Value of Maps
+  * The Value of Maps
 * * Cartography as Communication
 * * What Is a Good Map?
 * * Basic Elements of Map Composition
