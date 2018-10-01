@@ -2,7 +2,7 @@
 
 **Session coordinator**: Elton Barker (Open University), Gethin Rees (British Library), Valeria Vitale (Institute of Classical Studies)
 
-**YouTube link**: 
+**YouTube link**: https://youtu.be/KL4zBlRtkNo
 
 **Slides**: 
 
