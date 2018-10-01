@@ -2,7 +2,7 @@
 
 **Session coordinator**: Elisa Bonacini (IEMEST Palermo), Emma Bridges (University of London), Humphrey Southall (Portsmouth)
 
-**YouTube link**: 
+**YouTube link**: https://youtu.be/UrYKFXpY8Pc
 
 **Slides**: 
 
