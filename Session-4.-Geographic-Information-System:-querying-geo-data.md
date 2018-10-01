@@ -16,11 +16,11 @@
 ### Further reading
 
 * Kenneth E. Foote, Shannon Crum, and Natalia Vorotyntseva, "Cartographic Communication", The Geographer's Craft, 1995 (with subsequent revisions). Read the following sections:
-- The Value of Maps
-- Cartography as Communication
-- What Is a Good Map?
-- Basic Elements of Map Composition
-- The Cartographer's Palette: The Semiotics of Cartography
+* - The Value of Maps
+* - Cartography as Communication
+* - What Is a Good Map?
+* - Basic Elements of Map Composition
+* - The Cartographer's Palette: The Semiotics of Cartography
 * Stuart Dunn, 'Space as an Artefact: a perspective on "Neogeography" from the Digital Humanities', in Gabriel Bodard et al. (eds.), 'Digital research and the study of Classical Antiquity', Routledge 2010.
 * David J. Bodenhamer, John Corrigan, and Trevor M. Harris (eds.), 'The Spatial Humanities: GIS and the Future of Humanities Scholarship', Indiana University Press 2010.
 
