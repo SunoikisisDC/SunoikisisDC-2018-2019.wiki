@@ -2,7 +2,7 @@
 
 **Session coordinators**: Gabriel Bodard, Valeria Vitale (University of London)
 
-**YouTube link**: 
+**YouTube link**: https://youtu.be/6BJ6aUnTivc
 
 **Slides**: 
 
