@@ -31,7 +31,7 @@ This seminar will briefly introduce the Digital Approaches to Cultural Heritage 
 
 ### Other resources
 
-* Pleiades documentation https://pleiades.stoa.org/help
+* Pleiades Guidelines https://pleiades.stoa.org/help/editorial-guidelines
 * World-Historical Gazetteer agenda http://whgazetteer.org/
 * Map of Early Modern London (MoEML) documentation https://mapoflondon.uvic.ca/praxis.htm
 
