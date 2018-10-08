@@ -22,7 +22,7 @@ This seminar will briefly introduce the Digital Approaches to Cultural Heritage 
 ### Required readings
 
 * Southall, H., Mostern, R., & Berman, M. L. (2011). On historical gazetteers. International Journal of Humanities and Arts Computing, 5(2), 127-145. (available https://www.euppublishing.com/doi/pdfplus/10.3366/ijhac.2011.0028)
-* R. Mostern & I. Johnson (2008) From named place to naming event: creating gazetteers for history, International Journal of Geographical Information Science, 22:10, 1091-1108. (Available https://www.tandfonline.com/doi/abs/10.1080/13658810701851438)
+* Berman, M. L., Åhlfeldt, J., & Wick, M. (2012). Historical Gazetteer System Integration: CHGIS, Regnum Francorum, and GeoNames. 2016-12-10]. Available: http://www. people. fas. harvard. edu/chgis/gazetteer/AAG_Gaz Integration_Revised_2014. pdf.
 
 ### Further reading
 
