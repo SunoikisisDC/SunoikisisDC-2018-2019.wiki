@@ -11,7 +11,7 @@
 ### Required readings
 
 * Weiss, C. 2010. Determining Function of Pompeian Sidewalk Features through GIS Analysis, in: Frischer, B., J. Webb Crawford and D. Koller (eds.) Making History Interactive. Computer Applications and Quantitative Methods in Archaeology (CAA). Proceedings of the 37th International Conference, Williamsburg, Virginia, United States of America, March 22-26 2009. Archaeopress, Oxford, pp. 363-372. Available: http://proceedings.caaconference.org/files/2009/43_Weiss_CAA2009.pdf
-* P. Murrieta-Flores, C. Donaldson and I. Gregory, “GIS and Literary History: Advancing Digital Humanities research through the Spatial Analysis of historical travel writing and topographical literature,” Digital Humanities Quarterly, 11 (2017).
+* P. Murrieta-Flores, C. Donaldson and I. Gregory, “GIS and Literary History: Advancing Digital Humanities research through the Spatial Analysis of historical travel writing and topographical literature,” Digital Humanities Quarterly, 11 (2017). Available: http://www.digitalhumanities.org/dhq/vol/11/1/000283/000283.html
 
 ### Further reading
 
