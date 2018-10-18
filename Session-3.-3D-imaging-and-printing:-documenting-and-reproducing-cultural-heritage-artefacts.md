@@ -4,7 +4,7 @@
 
 **YouTube link**: https://youtu.be/6BJ6aUnTivc
 
-**Slides**: 
+**Slides**: https://goo.gl/GQoYsC
 
 ### Summary
 
