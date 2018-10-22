@@ -30,6 +30,7 @@ This class will introduce 3D imaging, i.e. the process of creating three dimensi
 * Wulff, R., Sedlazeck, A., & Koch, R. (2009). "3d reconstruction of archaeological trenches from photographs." In _2nd Scientific Computing and Cultural Heritage workshop_ (SCCH09), Heidelberg, Germany, November (pp. 16-18). Available: https://www.geomar.de/fileadmin/personal/fb2/mg/ajordt/3d_rec_from_photographs.pdf
 * David P. Smith (2016). "Active learning in the lecture theatre using 3D printed objects." _F1000Research_ 2016, 5:61. Available: https://dx.doi.org/10.12688%2Ff1000research.7632.2
 * Jentery Sayers, Devon Elliot, et al. (2016). "Between Bits and Atoms: Physical Computing and Desktop Fabrication in the Humanities." In _A New Companion to Digital Humanities_, ed. Schreibman, Siemens, Unsworth. Available: http://onlinelibrary.wiley.com/doi/10.1002/9781118680605.ch1/pdf
+*SPREAD WHAT HAS BEEN DESTROYED: INTERVIEW WITH MOREHSHIN ALLAHYARI. Available http://digicult.it/news/spread-what-has-been-destroyed-interview-with-morehshin-allahyari/
 
 ### Exercise
 
