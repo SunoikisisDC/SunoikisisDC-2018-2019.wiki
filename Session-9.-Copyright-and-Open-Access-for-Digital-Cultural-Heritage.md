@@ -20,3 +20,15 @@
 * S. Choudhury, "Position Paper on Licensing/Legal Matters" at Open Source Critical Editions workshop, King's College London, 2006. Digital Classicist wiki, available: https://wiki.digitalclassicist.org/OSCE_Choudhury_Paper
 * R. Tushnet, "Worth a Thousand Words: The Images of Copyright Law." Georgetown Law Faculty Working Papers. Paper 148 (2012). Available: http://scholarship.law.georgetown.edu/fwps_papers/148
 * …
+
+### Other resources
+
+* Free Academic Images ("They want you to use them") https://academicimages.wordpress.com/
+
+### Essay title
+
+…
+
+### Exercise
+
+…
