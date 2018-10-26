@@ -9,8 +9,8 @@
 ### Outline
 * What do we mean by public engagement?
 * Crowdsourcing as a form of engagement
-* Wikipedia in relation to engagement/crowdsourcing and democratising knowledge etc. Why experts/students/academics should get involved!
-* Some problems with representation on Wikipedia (both in terms of demographics of editors and content of pages)
+* Wikipedia in relation to engagement/crowdsourcing and democratising knowledge. Why experts, students, and academics should get involved
+* Some problems with representation on Wikipedia
 * Case study: #WCCWiki
 * Case study: GB1900
 * Case study: #iziTravel
