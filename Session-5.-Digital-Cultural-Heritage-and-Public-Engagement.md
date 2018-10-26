@@ -1,6 +1,6 @@
 **Date**: Thursday, November 1, 2018, 16h00 (UK time)
 
-**Session coordinator**: Elisa Bonacini (IEMEST Palermo), Emma Bridges (University of London), Humphrey Southall (Portsmouth)
+**Session coordinator**: Elisa Bonacini (University of South Florida), Emma Bridges (University of London), Humphrey Southall (Portsmouth)
 
 **YouTube link**: https://youtu.be/UrYKFXpY8Pc
 
@@ -11,9 +11,9 @@
 * Crowdsourcing as a form of engagement
 * Wikipedia in relation to engagement/crowdsourcing and democratising knowledge etc. Why experts/students/academics should get involved!
 * Some problems with representation on Wikipedia (both in terms of demographics of editors and content of pages)
-* Case studies: #WCCWiki
-* Case studies: GB1900
-* Case studies: #iziTravel
+* Case study: #WCCWiki
+* Case study: GB1900
+* Case study: #iziTravel
 
 ### Required reading
 
