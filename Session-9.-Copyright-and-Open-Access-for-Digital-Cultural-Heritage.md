@@ -15,3 +15,7 @@
 * ...
 
 ### Further reading
+
+* G. Bodard & J. Garcés, "Open Source Critical Editions: A Rationale." In M. Deegan & K. Sutherland, _Text Editing, Print, and the Digital World_ (Ashgate Press, 2009), pp. 84-98. Available: http://www.stoa.org/wordpress/wp-content/uploads/2010/09/Bodard-Garces_2009_Open-source-digital-editions.pdf
+* S. Choudhury, "Position Paper on Licensing/Legal Matters" at Open Source Critical Editions workshop, King's College London, 2006. Digital Classicist wiki, available: https://wiki.digitalclassicist.org/OSCE_Choudhury_Paper
+* …
