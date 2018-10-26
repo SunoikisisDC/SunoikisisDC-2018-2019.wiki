@@ -4,7 +4,7 @@
 Common sessions are held on Thursdays at 16h00-17h15 GMT / 18h00-19h15 EET
 
 Provisional programme:
-1. **Thu, Jan 10** [Epigraphic markup: Leiden to EpiDoc]() (Gabriel Bodard & Elli Mylonas)
+1. **Thu, Jan 10** [Epigraphic markup: Leiden to EpiDoc](ICS02 : 1. Epigraphic Markup) (Gabriel Bodard & Elli Mylonas)
 1. **Thu, Jan 17** Using online linguistic tools: dictionaries and text corpora (Helma Dik, Bridget Almas and Marja Vierros)
 1. **Thu, Jan 24** Geographic annotation of text (Valeria Vitale & others)
 1. **Thu, Jan 31** Linking and annotating secondary materials: case study of Wood Diaries and Palmyra (Jen Baird & Gabriel Bodard)
