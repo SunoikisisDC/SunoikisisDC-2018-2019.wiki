@@ -18,7 +18,7 @@
 ### Required reading
 
 * Littlejohn, A., & Hood, N. (2018). Becoming an Online Editor: Perceived Roles and Responsibilities of Wikipedia Editors. Information Research: An International Electronic Journal, 23(1), n1.
-* Bonacini, E. (2018). Partecipazione e co-creazione di valore culturale.# iziTRAVELSicilia ei principi della Convenzione di Faro/Participation and co-creation of cultural value.# iziTRAVELSicilia and the principles of the Faro Convention. IL CAPITALE CULTURALE. Studies on the Value of Cultural Heritage, (17), 227-273.
+* Bonacini, E. (2018). Digital heritage dissemination and the participatory storytelling project #iziTRAVELSicilia: the case of the Archaeological Museum of Syracuse (Italy). Available: https://acta.imeko.org/index.php/acta-imeko/article/view/IMEKO-ACTA-07%20%282018%29-03-07/pdf_1
 
 ### Further reading
 * Bakhshi, H. and Throsby, D. 2012. ‘New technologies in cultural institutions: theory, evidence and policy implications’, International Journal of Cultural Policy, Vol. 18, No. 2, pp. 205-222. Available at: <https://www.researchgate.net/publication/233049874_New_technologies_in_cultural_institutions_Theory_evidence_and_policy_implications>
