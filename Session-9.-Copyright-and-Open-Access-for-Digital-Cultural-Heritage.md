@@ -1,4 +1,4 @@
-**Date**: Thursday, November 15, 2018, 16h00 (UK time)
+**Date**: Thursday, November 29, 2018, 16h00 (UK time)
 
 **Session coordinator**: Gabriel Bodard (University of London), Andrea Wallace (Exeter)
 
