@@ -17,7 +17,7 @@
 
 ### Required reading
 
-* Littlejohn, A., & Hood, N. (2018). Becoming an Online Editor: Perceived Roles and Responsibilities of Wikipedia Editors. Information Research: An International Electronic Journal, 23(1), n1.
+* Littlejohn, A., & Hood, N. (2018). Becoming an Online Editor: Perceived Roles and Responsibilities of Wikipedia Editors. Information Research: An International Electronic Journal, 23(1), n1. Available: http://www.informationr.net/ir/23-1/paper784.html
 * Bonacini, E. (2018). Digital heritage dissemination and the participatory storytelling project #iziTRAVELSicilia: the case of the Archaeological Museum of Syracuse (Italy). Available: https://acta.imeko.org/index.php/acta-imeko/article/view/IMEKO-ACTA-07%20%282018%29-03-07/pdf_1
 
 ### Further reading
