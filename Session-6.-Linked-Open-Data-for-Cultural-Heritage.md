@@ -9,23 +9,23 @@
 ### Outline
 
 * Introduction to Linked Open data for the Ancient World: The semantic Web, URIs and lists of authorities, triples and the RDF format, ontologies
-* NOMISMA: Tools and strategies for large scale data integration
-* SNAP:DRGN: Connecting communities of users
-* PELAGIOS: The lightweight approach to LOD and the Open Annotation format
-* EPIGRAPHIC ONTOLOGY: using and combing different ontologies, and creating new ones
+* NOMISMA: Tools and strategies for large scale data integration;
+* SNAP:DRGN: Connecting communities of users;
+* PELAGIOS: The light-weight approach to LOD and the Open Annotation format;
+* EPIGRAPHIC ONTOLOGY: using and combing different ontologies, and creating new ones.
 
 ### Required reading
 
 * Bodard, G., Cayless, H., Depauw, M., Isaksen, L., Lawrence, F., & Rahtz, S. (2017). Standards for networking ancient person data: digital approaches to problems in prosopographical space. Available: https://journals.ub.uni-heidelberg.de/index.php/dco/article/viewFile/37975/35966
-* Noble, Keir, *Against Linked Open Data* (2017). (available: https://medium.com/@drkeir/against-linked-open-data-502a53b62fb7)
+* Noble, Keir, *Against Linked Open Data* (2017). Available: https://medium.com/@drkeir/against-linked-open-data-502a53b62fb7
 
 ### Further reading
 
 * Isaksen, Leif, Rainer Simon, Elton T. E. Barker, and Pau de Soto Canamares, "Pelagios and
 the emerging graph of ancient world data." In: *WebSci ’14: Proceedings of the 2014 ACM conference on Web
-science*, ACM (2014), pp. 197–201. (available: http://oro.open.ac.uk/43658/1/2014_Isaksen_Barker_etal_Pelagios_WebSci.pdf)
-* Berners-Lee, Tim, *Linked Data*, 2006. (available: https://www.w3.org/DesignIssues/LinkedData.html)
-* Blaney, Jonathan, "Introduction to the Principles of Linked Open Data." In *The Programming Historian* (2017). (available: https://programminghistorian.org/lessons/intro-to-linked-data)
+science*, ACM (2014), pp. 197–201. Available: http://oro.open.ac.uk/43658/1/2014_Isaksen_Barker_etal_Pelagios_WebSci.pdf)
+* Berners-Lee, Tim, *Linked Data*, 2006. (available: https://www.w3.org/DesignIssues/LinkedData.html
+* Blaney, Jonathan, "Introduction to the Principles of Linked Open Data." In *The Programming Historian* (2017). Available: https://programminghistorian.org/lessons/intro-to-linked-data
 * *Linked Data: Guides and Tutorials*: http://linkeddata.org/guides-and-tutorials
 
 ### Essay title
