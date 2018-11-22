@@ -4,7 +4,7 @@
 
 **YouTube link**: https://youtu.be/zk_gWMG40-w
 
-**Slides**: 
+**Slides**: https://goo.gl/HR3YYc
 
 ### Outline
 
@@ -29,4 +29,8 @@ Claire Lemercier, “Formal Network Methods in History: Why and How?” Availabl
 
 ### Exercise
 
-* ...
+* Learn the basics of making, analysing and visualising networks with the following tutorial: Network Analysis with Visone. It is a step by step standalone handout the holds all the description and information you need to learn network science from scratch. You can download the tutorial here:
+https://archaeologicalnetworks.wordpress.com/resources/
+
+* For those wishing a more advanced challenge and are interested in both agent-based modelling and network science, you can try ‘Importing a Roman Transport network with Netlogo’. This is a step-by-step tutorial that teaches you how to import the ORBIS network model of Roman transport into the agent-based modelling software Netlogo:
+https://archaeologicalnetworks.wordpress.com/resources/#transport
