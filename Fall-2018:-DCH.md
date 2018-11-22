@@ -11,7 +11,7 @@ All common sessions may be followed on the [SunoikisisDC YouTube channel](https:
 5. Nov. 1. [Digital Cultural Heritage and Public Engagement](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Session-5.-Digital-Cultural-Heritage-and-Public-Engagement) (Elisa Bonacini, Emma Bridges, Humphrey Southall)
 6. Nov. 8. [Linked Open Data for Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Session-6.-Linked-Open-Data-for-Cultural-Heritage) (Gabriel Bodard, Hugh Cayless, Tom Elliott, Jonathan Prag, Valeria Vitale)
 7. Nov. 15. [3D Modelling and Texturing](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Session-7.-3D-modelling-and-texturing) (Thomas Flynn, Rachel Opitz, Valeria Vitale)
-8. Nov. 22. [Social Network Analysis](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Session-8.-Social-Network-Analysis) (Tom Brughmans)
+8. Nov. 22. [Network Analysis](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Session-8.-Network-Analysis) (Tom Brughmans)
 9. Nov. 29. [Copyright and Open Access for Digital Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Session-9.-Copyright-and-Open-Access-for-Digital-Cultural-Heritage) (Gabriel Bodard, Andrea Wallace)
 
 \* Except for the first week (October 3, which is Wednesday)
