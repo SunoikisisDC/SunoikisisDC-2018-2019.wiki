@@ -26,6 +26,10 @@ Claire Lemercier, “Formal Network Methods in History: Why and How?” Availabl
 * Easley, David, and Jon Kleinberg. “Networks, Crowds, and Markets: Reasoning About a Highly Connected World,” 2010. https://www.cs.cornell.edu/home/kleinber/networks-book/, with the full download here: https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book.pdf. This book is a pretty excellent review of networks theory (with some game theory as well).
 * Weingart, Scott. “Networks Demystified 8: When Networks Are Inappropriate.” the scottbot irregular, November 5, 2013. http://scottbot.net/networks-demystified-8-when-networks-are-inappropriate/
 
+###Other Resources
+http://historicalnetworkresearch.org/
+https://connectedpast.net/
+https://archaeologicalnetworks.wordpress.com/
 
 ### Exercise
 
