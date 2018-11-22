@@ -22,7 +22,7 @@
 * G. Fertig(ed.), Social Networks, Political Institutions, and Rural Societies (Turnhout, 2015), 281–304
 Graham, Shawn, and Giovanni Ruffini. 2007. “Network Analysis and Greco-Roman Prosopography.” In Prosopography. Approaches and Applications. A Handbook. Ed. by Katherine S.B. Keats-Rohan, 325–36. Prosopographica et Genealogica. Occasional Publications of the Unit for Prosopographical Research 13. Oxford: Oxford University Press.
 * Isaksen, Leif (2008). "The application of network analysis to ancient transport geography: A case study of Roman Baetica." Digital Medievalist 4. Available: http://www.digitalmedievalist.org/journal/4/isaksen/
-Claire Lemercier, “Formal Network Methods in History: Why and How?” Available: https://hal.archives-ouvertes.fr/halshs-00521527/document
+* Claire Lemercier, “Formal Network Methods in History: Why and How?” Available: https://hal.archives-ouvertes.fr/halshs-00521527/document
 * Easley, David, and Jon Kleinberg. “Networks, Crowds, and Markets: Reasoning About a Highly Connected World,” 2010. https://www.cs.cornell.edu/home/kleinber/networks-book/, with the full download here: https://www.cs.cornell.edu/home/kleinber/networks-book/networks-book.pdf. This book is a pretty excellent review of networks theory (with some game theory as well).
 * Weingart, Scott. “Networks Demystified 8: When Networks Are Inappropriate.” the scottbot irregular, November 5, 2013. http://scottbot.net/networks-demystified-8-when-networks-are-inappropriate/
 
