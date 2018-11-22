@@ -27,9 +27,9 @@ Claire Lemercier, “Formal Network Methods in History: Why and How?” Availabl
 * Weingart, Scott. “Networks Demystified 8: When Networks Are Inappropriate.” the scottbot irregular, November 5, 2013. http://scottbot.net/networks-demystified-8-when-networks-are-inappropriate/
 
 ###Other Resources
-http://historicalnetworkresearch.org/
-https://connectedpast.net/
-https://archaeologicalnetworks.wordpress.com/
+* http://historicalnetworkresearch.org/
+* https://connectedpast.net/
+* https://archaeologicalnetworks.wordpress.com/
 
 ### Exercise
 
