@@ -47,3 +47,6 @@ Case studies:
     * https://www.nytimes.com/2016/03/11/arts/design/nefertiti-3-d-scanning-project-in-germany-raises-doubts.html
     * https://cosmowenman.com/2016/03/08/the-nefertiti-3d-scan-heist-is-a-hoax/ 
     * https://arstechnica.com/tech-policy/2016/03/one-of-the-greatest-art-heists-of-our-time-was-actually-a-data-hack/ 
+
+Feel free to look at further examples. You may find useful to consult this list:
+A. Wallace & D. McCarthy ["Survey of GLAM open access policy and practice [2.0].”](https://docs.google.com/spreadsheets/d/1WPS-KJptUJ-o8SXtg00llcxq0IKJu8eO6Ege_GrLaNc/edit#gid=1216556120) with explanation [here](https://docs.google.com/document/d/15U__Z50WCUM_OWQ9HKLvLMlkcMoCN68FLVl9OKJQ8yY/edit)
