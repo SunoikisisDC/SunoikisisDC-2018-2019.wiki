@@ -21,7 +21,6 @@ In the second part of the session, we shall discuss the value of open access lic
 
 * A. Wallace & R. Deazley, “Introduction” and “Exhibition Methodology” (27 pp.), Display At Your Own Risk: An experimental exhibition of digital cultural heritage, 2016. https://displayatyourownrisk.org/publications/ 
 * S. Katyal, “Can technoheritage be owned?” https://www.bostonglobe.com/ideas/2016/04/30/kaytal/jUr7WJ5XdIUm5yLLB7HGFP/story.html 
-* S. Choudhury, "Position Paper on Licensing/Legal Matters" at Open Source Critical Editions workshop, King's College London, 2006. Digital Classicist wiki, available: https://wiki.digitalclassicist.org/OSCE_Choudhury_Paper
 * K. Hamma, “Public Domain Art in an Age of Easier Mechanical Reproducibility.” http://www.dlib.org/dlib/november05/hamma/11hamma.html 
 * R. Tushnet, "Worth a Thousand Words: The Images of Copyright Law." Georgetown Law Faculty Working Papers. Paper 148 (2012). Available: http://scholarship.law.georgetown.edu/fwps_papers/148
 
@@ -33,8 +32,6 @@ In the second part of the session, we shall discuss the value of open access lic
 * P. Gerstenblith, “Technology Cultural Heritage Preservation.” https://displayatyourownrisk.org/gerstenblith/  
 * J. Pekel, “Democratising the Rijksmuseum.” https://pro.europeana.eu/files/Europeana_Professional/Publications/Democratising%20the%20Rijksmuseum.pdf 
 * House of Lord’s debate 12 September 2018 on image fees (starts mid-sentence): https://goo.gl/WijRK5 
-
-### Essay title
 
 ### Exercise
 (1) Compare the copyright information available for these digital projects. How easy is to retrieve such information? How clear are the terms and conditions? What they allow, and what they encourage, the users to do with their material? How does the copyright status of the digital documents affect the "ethos" of the project?
