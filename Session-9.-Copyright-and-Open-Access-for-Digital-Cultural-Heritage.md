@@ -43,6 +43,6 @@ Case studies:
 * [ArtUK](https://artuk.org/) vs [Open Inheritance Art](http://openiart.uk/) (The OIA website seems to be currently down. If problem persists, please look for information about the project online)
 * [Virtual World Heritage Laboratory](http://vwhl.squarespace.com/) vs [Bridgeman Images & Italian Ministry of Culture Agreement](https://bapla.org.uk/bridgeman-signs-historic-agreement-with-italian-ministry-of-culture/)
 * [The Nefertiti Hack](https://www.nytimes.com/2016/03/02/arts/design/other-nefertiti-3d-printer.html). Is it a hoax?
-1. https://www.nytimes.com/2016/03/11/arts/design/nefertiti-3-d-scanning-project-in-germany-raises-doubts.html
-2. https://cosmowenman.com/2016/03/08/the-nefertiti-3d-scan-heist-is-a-hoax/ 
-3. https://arstechnica.com/tech-policy/2016/03/one-of-the-greatest-art-heists-of-our-time-was-actually-a-data-hack/ 
+    * https://www.nytimes.com/2016/03/11/arts/design/nefertiti-3-d-scanning-project-in-germany-raises-doubts.html
+    * https://cosmowenman.com/2016/03/08/the-nefertiti-3d-scan-heist-is-a-hoax/ 
+    * https://arstechnica.com/tech-policy/2016/03/one-of-the-greatest-art-heists-of-our-time-was-actually-a-data-hack/ 
