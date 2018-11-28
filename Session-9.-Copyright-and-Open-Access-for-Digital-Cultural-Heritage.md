@@ -26,8 +26,6 @@ The seminar will start discussing the various copyright considerations that must
 
 
 ### Other resources
-
-* Art UK https://artuk.org/
 * Free Academic Images ("They want you to use them") https://academicimages.wordpress.com/
 * Open Context: web-based research data publishing https://opencontext.org/
 * Wikimedia Commons https://commons.wikimedia.org/
