@@ -38,7 +38,7 @@ In the second part of the session, we shall discuss the value of open access lic
 ### Essay title
 
 ### Exercise
-1) Compare the copyright information available for these digital projects. How easy is to retrieve such information? How clear are the terms and conditions? What they allow, and what they encourage, the users to do with their material? How does the copyright status of the digital documents affect the "ethos" of the project?
+(1) Compare the copyright information available for these digital projects. How easy is to retrieve such information? How clear are the terms and conditions? What they allow, and what they encourage, the users to do with their material? How does the copyright status of the digital documents affect the "ethos" of the project?
 
 Case studies:
 * [ArtUK](https://artuk.org/) vs [Open Inheritance Art](http://openiart.uk/) (The OIA website seems to be currently down. If problem persists, please look for information about the project online)
@@ -49,4 +49,4 @@ Case studies:
     * https://arstechnica.com/tech-policy/2016/03/one-of-the-greatest-art-heists-of-our-time-was-actually-a-data-hack/ 
 * Feel free to look at further examples. You may find useful to consult this list: A. Wallace & D. McCarthy ["Survey of GLAM open access policy and practice [2.0].”](https://docs.google.com/spreadsheets/d/1WPS-KJptUJ-o8SXtg00llcxq0IKJu8eO6Ege_GrLaNc/edit#gid=1216556120) with explanation [here](https://docs.google.com/document/d/15U__Z50WCUM_OWQ9HKLvLMlkcMoCN68FLVl9OKJQ8yY/edit)
 
-2) With reference to your own work, either assessments for this course or in other digital cultural heritage projects, consider the intellectual property and licensing implications of (a) any data, software or other materials you use or re-use, and (b) the outputs, tools, practices and results you are going to publish. How would you go about making your work reproducible by others, as required by Open Science principles?
+(2) With reference to your own work, either assessments for this course or in other digital cultural heritage projects, consider the intellectual property and licensing implications of (a) any data, software or other materials you use or re-use, and (b) the outputs, tools, practices and results you are going to publish. How would you go about making your work reproducible by others, as required by Open Science principles?
