@@ -38,7 +38,8 @@ The seminar will start discussing the various copyright considerations that must
 ### Essay title
 
 ### Exercise
-Compare the copyright information available on these couples of digital projects. How easy is to retrieve such information? How clear are the terms? What they allow, and what they encourage, the users to do with their material? How does the copyright status of the digital documents affect the "ethos" of the project?
+Compare the copyright information available for these digital projects. How easy is to retrieve such information? How clear are the terms and conditions? What they allow, and what they encourage, the users to do with their material? How does the copyright status of the digital documents affect the "ethos" of the project?
+
 Case studies:
 * [ArtUK](https://artuk.org/) vs [Open Inheritance Art](http://openiart.uk/) (The OIA website seems to be currently down. If problem persists, please look for information about the project online)
 * [Virtual World Heritage Laboratory](http://vwhl.squarespace.com/) vs [Bridgeman Images & Italian Ministry of Culture Agreement](https://bapla.org.uk/bridgeman-signs-historic-agreement-with-italian-ministry-of-culture/)
