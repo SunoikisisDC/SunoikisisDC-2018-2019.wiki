@@ -9,6 +9,8 @@
 ### Outline
 The seminar will start discussing the various copyright considerations that must be taken into account during the digitisation of material collections and outlining the various layers of restrictions which might arise during user engagement with digital surrogates. We will then talk, more in detail, about the publication of images and interpretation of the terms ‘fair dealing’ and ‘commercial’ vs ‘non-commercial’.
 
+In the second part of the session, we shall discuss the value of open access licenses and the open source software model for digital cutural heritage scholarship, with particular reference to the importance of open data and reproducible methods in open scholarship. Last, we will present a short case study on a digital imaging project, highlighting issues of copyright, open access, and archiving.
+
 ### Required readings
 
 * G. Petri (2014). "The Public Domain vs. the Museum: The Limits of Copyright and Reproductions of Two-dimensional Works of Art." _Journal of Conservation and Museum Studies_ 12(1), Art. 8. Available: http://doi.org/10.5334/jcms.1021217
