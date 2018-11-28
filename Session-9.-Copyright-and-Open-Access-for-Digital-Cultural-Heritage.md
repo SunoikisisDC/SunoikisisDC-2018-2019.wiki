@@ -15,12 +15,11 @@ In the second part of the session, we shall discuss the value of open access lic
 
 * G. Petri (2014). "The Public Domain vs. the Museum: The Limits of Copyright and Reproductions of Two-dimensional Works of Art." _Journal of Conservation and Museum Studies_ 12(1), Art. 8. Available: http://doi.org/10.5334/jcms.1021217
 
-* ...
+* G. Bodard & J. Garcés, "Open Source Critical Editions: A Rationale." In M. Deegan & K. Sutherland, _Text Editing, Print, and the Digital World_ (Ashgate Press, 2009), pp. 84-98. Available: http://www.stoa.org/wordpress/wp-content/uploads/2010/09/Bodard-Garces_2009_Open-source-digital-editions.pdf
 
 ### Further reading
 
 * A. Wallace & R. Deazley, “Introduction” and “Exhibition Methodology” (27 pp.), Display At Your Own Risk: An experimental exhibition of digital cultural heritage, 2016. https://displayatyourownrisk.org/publications/ 
-* G. Bodard & J. Garcés, "Open Source Critical Editions: A Rationale." In M. Deegan & K. Sutherland, _Text Editing, Print, and the Digital World_ (Ashgate Press, 2009), pp. 84-98. Available: http://www.stoa.org/wordpress/wp-content/uploads/2010/09/Bodard-Garces_2009_Open-source-digital-editions.pdf
 * S. Katyal, “Can technoheritage be owned?” https://www.bostonglobe.com/ideas/2016/04/30/kaytal/jUr7WJ5XdIUm5yLLB7HGFP/story.html 
 * S. Choudhury, "Position Paper on Licensing/Legal Matters" at Open Source Critical Editions workshop, King's College London, 2006. Digital Classicist wiki, available: https://wiki.digitalclassicist.org/OSCE_Choudhury_Paper
 * K. Hamma, “Public Domain Art in an Age of Easier Mechanical Reproducibility.” http://www.dlib.org/dlib/november05/hamma/11hamma.html 
