@@ -6,7 +6,7 @@ Common sessions are held on Thursdays at 16h00-17h15 GMT / 18h00-19h15 EET
 Provisional programme:
 1. **Thu, Jan 10** [Epigraphic markup: Leiden to EpiDoc](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-1.-Epigraphic-Markup) (Gabriel Bodard & Elli Mylonas)
 1. **Thu, Jan 17** [Using online linguistic tools: dictionaries and text corpora](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-2.-Using-online-linguistic-tools) (Helma Dik, Bridget Almas and Marja Vierros)
-1. **Thu, Jan 24** [Geographic annotation of text](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-3.-Geographic-annotation) (Valeria Vitale & others)
+1. **Thu, Jan 24** [Geographic annotation of text](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-3.-Geographic-annotation) (Antonis Hadjikyriacou, Sinai Rusinek and Valeria Vitale)
 1. **Thu, Jan 31** [Linking and annotating secondary materials: case study of Wood Diaries and Palmyra](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-4.-Annotating-secondary-materials) (Jen Baird & Gabriel Bodard)
 1. **Thu, Feb 7** [Introduction to Treebanking](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-5.-Introduction-to-Treebanking) (Marja Vierros & Polina Yordanova)
 1. **Thu, Feb 14** [Translation alignment and language pedagogy](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-6.-Translation-alignment) (Maryam Foradi & Farnoosh Shamsian)
