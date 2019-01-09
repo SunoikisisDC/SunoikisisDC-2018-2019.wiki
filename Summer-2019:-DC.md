@@ -4,18 +4,18 @@
 Common sessions are held on Thursdays at 17h00-18h15 CEST
 
 Provisional programme:
-1. **Thu, April 4**
-2. **Thu, April 11**
-3. **Thu, April 18**
-4. **Thu, April 25**
-5. **Thu, May 2**
-6. **Thu, May 9**
-7. **Thu, May 16**
-8. **Thu, May 23**
-9. **Thu, May 30** No session
-10. **Thu, June 6**
-11. **Thu, June 13**
-12. **Thu, June 20**
-13. **Thu, June 27**
-14. **Thu, July 4**
-15. **Thu, July 11**
+1. **Thu, April 4**:
+2. **Thu, April 11**:
+3. **Thu, April 18**:
+4. **Thu, April 25**:
+5. **Thu, May 2**:
+6. **Thu, May 9**:
+7. **Thu, May 16**:
+8. **Thu, May 23**:
+9. **Thu, May 30**: No session (Ascension Thursday)
+10. **Thu, June 6**:
+11. **Thu, June 13**:
+12. **Thu, June 20**:
+13. **Thu, June 27**:
+14. **Thu, July 4**:
+15. **Thu, July 11**:
