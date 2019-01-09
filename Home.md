@@ -9,4 +9,4 @@
 
 * [Fall 2018: Sunoikisis DCH](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Fall-2018:-DCH) (chaired by Valeria Vitale)
 * [Spring 2019: Sunoikisis Digital Classics](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Spring-2019:-DC) (chaired by Gabriel Bodard and Marja Vierros)
-* Summer 2019: Sunoikisis Digital Classics (chaired by Monica Berti)
+* [Summer 2019: Sunoikisis Digital Classics](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer-2019:-DC) (chaired by Monica Berti)
