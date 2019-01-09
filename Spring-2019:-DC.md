@@ -1,7 +1,7 @@
 ## Sunoikisis Digital Classics, Spring 2019
 ### Convened by Gabriel Bodard and Marja Vierros
 
-Common sessions are held on Thursdays at 16h00-17h15 GMT / 18h00-19h15 EET
+Common sessions are held on Thursdays at 16h00-17h15 GMT / 17h00-18h15 CET / 18h00-19h15 EET
 
 Provisional programme:
 1. **Thu, Jan 10** [Epigraphic markup: Leiden to EpiDoc](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-1.-Epigraphic-Markup) (Gabriel Bodard & Elli Mylonas)
