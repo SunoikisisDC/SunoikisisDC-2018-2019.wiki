@@ -11,7 +11,7 @@ Provisional programme:
 1. **Thu, Feb 7** [Introduction to Treebanking](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-5.-Introduction-to-Treebanking) (Marja Vierros & Polina Yordanova)
 1. **Thu, Feb 14** [Translation alignment and language pedagogy](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-6.-Translation-alignment) (Maryam Foradi & Farnoosh Shamsian)
 1. **Thu, Feb 21** [Using treebanked corpora: Universal Dependencies](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-7.-Using-Treebanks) (Timo Korkiakangas & Marco Passarotti)
-1. **Thu, Feb 28** [Introduction to programming through R](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-8.-Introduction-to-R) (Christopher Ohge, Robert Gorman & Maciej Eder)
+1. **Thu, Feb 28** [Introduction to programming through R](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-8.-Introduction-to-R) (Christopher Ohge & Gabriel Bodard)
 1. **Thu, Mar 7** [Digital methods in ancient palaeography](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-9.-Digital-palaeography) (Yasmine Amory, Isabelle Marthot-Santaniello & Simona Stoyanova)
 1. **Thu, Mar 14** [Text analysis, stylometry, visualisation using R](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/ICS02:-10.-Text-analysis-with-R) (Christopher Ohge, Robert Gorman & Maciej Eder)
 
