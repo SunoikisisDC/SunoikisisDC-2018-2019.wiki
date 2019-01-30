@@ -10,12 +10,12 @@ Provisional programme:
 4. **Thu, April 25**:
 5. **Thu, May 2**:
 6. **Thu, May 9**:
-7. **Thu, May 16**:
+7. **Thu, May 16**: A digital critical edition of Servius (Katy K. Felkner) 
 8. **Thu, May 23**:
 9. **Thu, May 30**: No session (Ascension Thursday)
 10. **Thu, June 6**:
 11. **Thu, June 13**:
 12. **Thu, June 20**:
-13. **Thu, June 27**:UNESP: Anise Ferreira, Caio Camargo, Michel Reis & Henrique Guimarães 
+13. **Thu, June 27**: Anise Ferreira, Caio Camargo, Michel Reis & Henrique Guimarães (UNESP)
 14. **Thu, July 4**:
 15. **Thu, July 11**:
