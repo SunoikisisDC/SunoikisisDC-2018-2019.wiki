@@ -16,6 +16,6 @@ Provisional programme:
 10. **Thu, June 6**:
 11. **Thu, June 13**:
 12. **Thu, June 20**:
-13. **Thu, June 27**: Diverse comparative studies and the digital classicist work: Greek, Portuguese and Brazilian Sign Language (BSL/LIBRAS) (Anise Ferreira, Caio Camargo, Michel Reis & Henrique Guimarães, UNESP)
+13. **Thu, June 27**: Diverse comparative studies and the digital classicist work: Greek/grc, Portuguese/por and Brazilian Sign Language/bzs (LIBRAS) (Anise Ferreira, Caio Camargo, Michel Reis & Henrique Guimarães, UNESP)
 14. **Thu, July 4**:
 15. **Thu, July 11**:
