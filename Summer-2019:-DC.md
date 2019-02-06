@@ -10,7 +10,7 @@ Provisional programme:
 4. **Thu, April 25**:
 5. **Thu, May 2**:
 6. **Thu, May 9**:
-7. **Thu, May 16**: Servius: An Object-Oriented Approach (Katy K. Felkner) 
+7. **Thu, May 16**: [Servius: An Object-Oriented Approach](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Servius---An-Object-Oriented-Approach) (Katy K. Felkner) 
 8. **Thu, May 23**:
 9. **Thu, May 30**: No session (Ascension Thursday)
 10. **Thu, June 6**:
