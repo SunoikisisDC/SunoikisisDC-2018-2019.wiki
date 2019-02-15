@@ -11,7 +11,7 @@ Provisional programme:
 5. **Thu, May 2**:
 6. **Thu, May 9**:
 7. **Thu, May 16**: [Servius: An Object-Oriented Approach](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Servius---An-Object-Oriented-Approach) (Katy K. Felkner) 
-8. **Thu, May 23**:
+8. **Thu, May 23**: Peripleo and Linked Open Data (OAD) for Archaeology (Chiara Palladino)
 9. **Thu, May 30**: No session (Ascension Thursday)
 10. **Thu, June 6**:
 11. **Thu, June 13**:
