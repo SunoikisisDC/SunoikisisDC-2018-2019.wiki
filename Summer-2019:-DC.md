@@ -13,7 +13,7 @@ Provisional programme:
 7. **Thu, May 16**: [Servius: An Object-Oriented Approach](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Servius---An-Object-Oriented-Approach) (Katy K. Felkner) 
 8. **Thu, May 23**: Peripleo and Linked Open Data (OAD) for Archaeology (Chiara Palladino)
 9. **Thu, May 30**: No session (Ascension Thursday)
-10. **Thu, June 6**:
+10. **Thu, June 6**: Digital Representation of Date and Time (Monica Berti, Gabriel Bodard, Frank Grieshaber, Tamara Kalkhitashvili)
 11. **Thu, June 13**:
 12. **Thu, June 20**: Magic (Gabriel Bodard and Franziska Naether)
 13. **Thu, June 27**: Diverse comparative studies and the digital classicist work: Greek/grc, Portuguese/por and Brazilian Sign Language/bzs (LIBRAS) (Anise Ferreira, Caio Camargo, Michel Reis & Henrique Guimarães, UNESP)
