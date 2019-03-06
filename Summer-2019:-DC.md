@@ -11,11 +11,11 @@ Provisional programme:
 5. **Thu, May 2**: [Programming for Humanistis] (Angelos Barmpoutis and Eleni Bozia)
 6. **Thu, May 9**: [Linguistics program] (Eleni Bozia)
 7. **Thu, May 16**: [Servius: An Object-Oriented Approach](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Servius---An-Object-Oriented-Approach) (Katy K. Felkner) 
-8. **Thu, May 23**: Peripleo and Linked Open Data (OAD) for Archaeology (Chiara Palladino)
+8. **Thu, May 23**: [Peripleo and Linked Open Data (OAD) for Archaeology] (Chiara Palladino)
 9. **Thu, May 30**: NO SESSION (Ascension Thursday)
-10. **Thu, June 6**: Digital Representation of Date and Time (Monica Berti, Gabriel Bodard, Frank Grieshaber, Tamara Kalkhitashvili)
+10. **Thu, June 6**: [Digital Representation of Date and Time] (Monica Berti, Gabriel Bodard, Frank Grieshaber, Tamara Kalkhitashvili)
 11. **Thu, June 13**:
-12. **Thu, June 20**: Magic (Gabriel Bodard and Franziska Naether)
-13. **Thu, June 27**: Diverse comparative studies and the digital classicist work: Greek/grc, Portuguese/por and Brazilian Sign Language/bzs (LIBRAS) (Anise Ferreira, Caio Camargo, Michel Reis & Henrique Guimarães, UNESP)
+12. **Thu, June 20**: [Magic] (Gabriel Bodard and Franziska Naether)
+13. **Thu, June 27**: [Diverse comparative studies and the digital classicist work: Greek/grc, Portuguese/por and Brazilian Sign Language/bzs (LIBRAS)] (Anise Ferreira, Caio Camargo, Michel Reis & Henrique Guimarães, UNESP)
 14. **Thu, July 4**:
 15. **Thu, July 11**:
