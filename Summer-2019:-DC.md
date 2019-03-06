@@ -4,7 +4,7 @@
 Common sessions are held on Thursdays at 17h00-18h15 CEST
 
 Provisional programme:
-1. **Thu, April 4**:
+1. **Thu, April 4**: [Introduction to SunoikisisDC Spring 2019] (Monica Berti)
 2. **Thu, April 11**:
 3. **Thu, April 18**:
 4. **Thu, April 25**:
