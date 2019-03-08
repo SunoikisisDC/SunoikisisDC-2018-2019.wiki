@@ -6,7 +6,7 @@ Common sessions are held on Thursdays at 17h00-18h15 CEST
 Provisional programme:
 1. **Thu, April 4**: [Introduction to SunoikisisDC Spring 2019] (Monica Berti)
 2. **Thu, April 11**:
-3. **Thu, April 18**:
+3. **Thu, April 18**: Zagreb team
 4. **Thu, April 25**:
 5. **Thu, May 2**: [Programming for Humanistis] (Angelos Barmpoutis and Eleni Bozia)
 6. **Thu, May 9**: [Linguistics program] (Eleni Bozia)
@@ -14,7 +14,7 @@ Provisional programme:
 8. **Thu, May 23**: [Peripleo and Linked Open Data (OAD) for Archaeology] (Chiara Palladino)
 9. **Thu, May 30**: NO SESSION (Ascension Thursday)
 10. **Thu, June 6**: [Digital Representation of Date and Time] (Monica Berti, Gabriel Bodard, Frank Grieshaber, Tamara Kalkhitashvili)
-11. **Thu, June 13**:
+11. **Thu, June 13**: Zagreb team
 12. **Thu, June 20**: [Magic] (Gabriel Bodard and Franziska Naether)
 13. **Thu, June 27**: [Diverse comparative studies and the digital classicist work: Greek/grc, Portuguese/por and Brazilian Sign Language/bzs (LIBRAS)] (Anise Ferreira, Caio Camargo, Michel Reis & Henrique Guimarães, UNESP)
 14. **Thu, July 4**:
