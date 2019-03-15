@@ -17,5 +17,5 @@ Provisional programme:
 11. **Thu, June 13**: Zagreb team
 12. **Thu, June 20**: [Magic] (Gabriel Bodard and Franziska Naether)
 13. **Thu, June 27**: [Diverse comparative studies and the digital classicist work: Greek/grc, Portuguese/por and Brazilian Sign Language/bzs (LIBRAS)] (Anise Ferreira, Caio Camargo, Michel Reis & Henrique Guimarães, UNESP)
-14. **Thu, July 4**: [Sacife Viewer] (James Tauber)
-15. **Thu, July 11**:
+14. **Thu, July 4**: [The Scaife Viewer Reading Environment] (James Tauber)
+15. **Thu, July 11**: [The Coptic Scriptorium Project] Caroline Schröder
