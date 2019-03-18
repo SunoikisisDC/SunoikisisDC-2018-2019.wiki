@@ -1,5 +1,5 @@
 ### Sunoikisis Digital Classics, Summer 2019
-## Session 10. Digital Representation of Date and Time
+## Session 10. Digital Representations of Date and Time
 
 Thursday June 6, 17:00 UK - 18:15 CEST
 
