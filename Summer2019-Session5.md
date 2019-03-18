@@ -1,5 +1,5 @@
 ### Sunoikisis Digital Classics, Summer 2019
-## Session 5. Digital Philology
+## Session 5.
 Thursday May 2, 17:00 UK - 18:15 CEST
 
 Convenors: 
