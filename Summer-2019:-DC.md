@@ -7,7 +7,7 @@ Provisional programme:
 1. **Thu, April 4**: [Introduction to SunoikisisDC Spring 2019](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session1) (Monica Berti)
 2. **Thu, April 11**: [Digital Philology](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session2) (Federico Boschetti)
 3. **Thu, April 18**: [Zagreb team](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session3)
-4. **Thu, April 25**:
+4. **Thu, April 25**: NO CLASS
 5. **Thu, May 2**: [Programming for Humanistis] (Angelos Barmpoutis and Eleni Bozia)
 6. **Thu, May 9**: [Linguistics program] (Eleni Bozia)
 7. **Thu, May 16**: [Servius: An Object-Oriented Approach](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Servius---An-Object-Oriented-Approach) (Katy K. Felkner) 
