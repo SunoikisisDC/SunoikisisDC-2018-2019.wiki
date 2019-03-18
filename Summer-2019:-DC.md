@@ -14,7 +14,7 @@ Provisional programme:
 8. **Thu, May 23**: [Peripleo and Linked Open Data (OAD) for Archaeology](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session8) (Chiara Palladino)
 9. **Thu, May 30**: NO SESSION (Ascension Thursday)
 10. **Thu, June 6**: [Digital Representation of Date and Time](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session10) (Monica Berti, Gabriel Bodard, Frank Grieshaber, Tamara Kalkhitashvili)
-11. **Thu, June 13**: Zagreb team
+11. **Thu, June 13**: [Zagreb team](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session11)
 12. **Thu, June 20**: [Magic] (Gabriel Bodard and Franziska Naether)
 13. **Thu, June 27**: [Diverse comparative studies and the digital classicist work: Greek/grc, Portuguese/por and Brazilian Sign Language/bzs (LIBRAS)] (Anise Ferreira, Caio Camargo, Michel Reis & Henrique Guimarães, UNESP)
 14. **Thu, July 4**: [The Scaife Viewer Reading Environment] (James Tauber)
