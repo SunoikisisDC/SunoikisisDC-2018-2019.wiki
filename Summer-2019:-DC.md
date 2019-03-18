@@ -9,7 +9,7 @@ Provisional programme:
 3. **Thu, April 18**: [Zagreb team](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session3)
 4. **Thu, April 25**: NO CLASS
 5. **Thu, May 2**: [Programming for Humanistis](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session5) (Angelos Barmpoutis and Eleni Bozia)
-6. **Thu, May 9**: [Linguistics program] (Eleni Bozia)
+6. **Thu, May 9**: [Linguistics program](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session6) (Eleni Bozia)
 7. **Thu, May 16**: [Servius: An Object-Oriented Approach](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Servius---An-Object-Oriented-Approach) (Katy K. Felkner) 
 8. **Thu, May 23**: [Peripleo and Linked Open Data (OAD) for Archaeology] (Chiara Palladino)
 9. **Thu, May 30**: NO SESSION (Ascension Thursday)
