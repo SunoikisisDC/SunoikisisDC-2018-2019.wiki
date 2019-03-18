@@ -1,8 +1,10 @@
 ### Sunoikisis Digital Classics, Summer 2019
-## Session 3. Digital Philology
+## Session 3. 
 Thursday April 18, 17:00 UK - 18:15 CEST
 
-Convenors: YouTube link:
+Convenors:
+
+YouTube link:
 
 Slides: 
 
