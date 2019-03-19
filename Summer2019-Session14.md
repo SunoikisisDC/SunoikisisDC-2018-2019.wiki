@@ -1,5 +1,5 @@
 ### Sunoikisis Digital Classics, Summer 2019
-## Session 14. 
+## Session 14. The Scaife Viewer Reading Environment
 Thursday July 4, 17:00 - 18:15 CEST
 
 Convenor: James Tauber (Eldarion) 
