@@ -2,7 +2,7 @@
 ## Session 14. 
 Thursday July 4, 17:00 - 18:15 CEST
 
-Convenors: 
+Convenor: James Tauber (Eldarion) 
 
 YouTube link:
 
