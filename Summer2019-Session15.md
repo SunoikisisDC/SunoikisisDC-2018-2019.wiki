@@ -1,8 +1,8 @@
 ### Sunoikisis Digital Classics, Summer 2019
-## Session 15. 
+## Session 15. The Coptic Scriptorium Project
 Thursday July 11, 17:00 - 18:15 CEST
 
-Convenors: 
+Convenor: Caroline Schröder (university of the Pacific)
 
 YouTube link:
 
