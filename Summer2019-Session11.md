@@ -1,8 +1,8 @@
 ### Sunoikisis Digital Classics, Summer 2019
-## Session 11. 
+## Session 11. From Annotated Text to Vocabulary Exercises
 Thursday June 13, 17:00 - 18:15 CEST
 
-Convenors: 
+Convenors: [Neven Jovanović](http://orcid.org/0000-0002-9119-399X) and the Sunoikisis Summer 2019 Class of the University of Zagreb, Faculty of Humanities and Social Sciences
 
 YouTube link:
 
