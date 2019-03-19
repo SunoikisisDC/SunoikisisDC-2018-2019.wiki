@@ -2,7 +2,7 @@
 ## Session 6. Stylometric analysis of Greek, using vocabulary, grammar, and syntax
 Thursday May 9, 17:00 - 18:15 CEST
 
-Convenors: Eleni Bozia (University of Florida)
+Convenor: Eleni Bozia (University of Florida)
 
 YouTube link:
 
