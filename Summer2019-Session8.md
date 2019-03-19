@@ -2,7 +2,7 @@
 ## Session 8. 
 Thursday May 23, 17:00 - 18:15 CEST
 
-Convenors: 
+Convenor: Chiara Palladino (Furman University)
 
 YouTube link:
 
