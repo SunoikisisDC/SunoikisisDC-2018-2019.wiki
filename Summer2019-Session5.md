@@ -2,7 +2,7 @@
 ## Session 5.
 Thursday May 2, 17:00 UK - 18:15 CEST
 
-Convenors: 
+Convenors: Angelos Barmpoutis & Eleni Bozia (University of Florida)
 
 YouTube link:
 
