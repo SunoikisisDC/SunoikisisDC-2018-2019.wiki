@@ -2,7 +2,7 @@
 ## Session 2. Digital Philology
 Thursday April 11, 17:00 UK - 18:15 CEST
 
-Convenors: Federico Boschetti
+Convenors: Federico Boschetti and Angelo Mario Del Grosso (Istituto di Linguistica Computazionale "A. Zampolli" - CNR Pisa)
 
 YouTube link:
 
