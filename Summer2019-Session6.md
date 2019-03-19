@@ -1,8 +1,8 @@
 ### Sunoikisis Digital Classics, Summer 2019
-## Session 6. 
+## Session 6. Stylometric analysis of Greek, using vocabulary, grammar, and syntax
 Thursday May 9, 17:00 UK - 18:15 CEST
 
-Convenors: 
+Convenors: Eleni Bozia (University of Florida)
 
 YouTube link:
 
