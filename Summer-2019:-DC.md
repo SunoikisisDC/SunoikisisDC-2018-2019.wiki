@@ -5,7 +5,7 @@ Common sessions are held on Thursdays at 17h00-18h15 CEST
 
 Provisional programme:
 1. **Thu, April 4**: [Introduction to SunoikisisDC Spring 2019](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session1) (Monica Berti)
-2. **Thu, April 11**: [Digital Philology](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session2) (Federico Boschetti)
+2. **Thu, April 11**: [Digital Philology](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session2) (Federico Boschetti and Angelo Mario Del Grosso)
 3. **Thu, April 18**: [Zagreb team](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session3)
 4. **Thu, April 25**: NO SESSION
 5. **Thu, May 2**: [Programming for Humanistis](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session5) (Angelos Barmpoutis and Eleni Bozia)
