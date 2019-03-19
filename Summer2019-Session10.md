@@ -1,7 +1,7 @@
 ### Sunoikisis Digital Classics, Summer 2019
 ## Session 10. Digital Representations of Ancient Dates
 
-Thursday June 6, 17:00 UK - 18:15 CEST
+Thursday June 6, 17:00 - 18:15 CEST
 
 Convenors: Monica Berti, Gabriel Bodard, Frank Grieshaber, Tamara Kalkhitashvili
 
