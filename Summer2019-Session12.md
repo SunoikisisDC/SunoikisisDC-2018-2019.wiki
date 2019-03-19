@@ -2,7 +2,7 @@
 ## Session 12.
 Thursday June 20, 17:00 - 18:15 CEST
 
-Convenors: 
+Convenors: Gabriel Bodard (Institute of Classical Studies London) & Franziska Naether (Universität Leipzig)
 
 YouTube link:
 
