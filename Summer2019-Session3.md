@@ -2,7 +2,7 @@
 ## Session 3. 
 Thursday April 18, 17:00 - 18:15 CEST
 
-Convenors:
+Convenors: [Neven Jovanović](http://orcid.org/0000-0002-9119-399X), University of Zagreb, Faculty of Humanities and Social Sciences, Department of Classical Philology
 
 YouTube link:
 
