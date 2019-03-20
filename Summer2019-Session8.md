@@ -1,5 +1,5 @@
 ### Sunoikisis Digital Classics, Summer 2019
-## Session 8. 
+## Session 8.  Peripleo and Linked Open Data (OAD) for Archaeology
 Thursday May 23, 17:00 - 18:15 CEST
 
 Convenor: Chiara Palladino (Furman University)
