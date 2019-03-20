@@ -1,4 +1,4 @@
-## Sunooikisis Digital Cultural Heritage programme
+## Sunoikisis Digital Cultural Heritage programme, Fall 2019
 
 ### Convened by Valeria Vitale (Institute of Classical Studies)
 
