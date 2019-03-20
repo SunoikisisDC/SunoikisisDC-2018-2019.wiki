@@ -1,4 +1,4 @@
-## Sunoikisis Digital Classics, Spring 2019
+## Sunoikisis Digital Classics, Summer 2019
 ### Convened by Monica Berti
 
 Common sessions are held on Thursdays at 17h00-18h15 CEST
