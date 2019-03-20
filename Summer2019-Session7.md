@@ -1,8 +1,8 @@
 ### Sunoikisis Digital Classics, Summer 2019
-## Session 7. 
+## Session 7. Servius: An Object-Oriented Approach
 Thursday May 16, 17:00 - 18:15 CEST
 
-Convenors: 
+Convenors: Katy K. Felkner (University of Oklahoma)
 
 YouTube link:
 
