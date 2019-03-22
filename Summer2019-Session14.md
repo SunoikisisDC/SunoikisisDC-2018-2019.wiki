@@ -4,7 +4,7 @@ Thursday July 4, 17:00 - 18:15 CEST
 
 Convenor: James Tauber (Eldarion) 
 
-YouTube link:
+YouTube link: [https://www.youtube.com/watch?v=Jp_99HL-Ymg](https://www.youtube.com/watch?v=Jp_99HL-Ymg)
 
 Slides: 
 
