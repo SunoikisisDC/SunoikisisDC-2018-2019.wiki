@@ -4,7 +4,7 @@ Thursday June 27, 17:00 - 18:15 CEST
 
 Convenors: Anise Ferreira, Caio Camargo, Michel Reis, and Henrique Guimarães (Universidade Estadual Paulista - Araraquara)
 
-YouTube link:
+YouTube link: [https://www.youtube.com/watch?v=Gl1uG_TvH0g](https://www.youtube.com/watch?v=Gl1uG_TvH0g)
 
 Slides: 
 
