@@ -4,7 +4,7 @@ Thursday May 23, 17:00 - 18:15 CEST
 
 Convenor: Chiara Palladino (Furman University)
 
-YouTube link:
+YouTube link: [https://www.youtube.com/watch?v=eIlQkwluN9A](https://www.youtube.com/watch?v=eIlQkwluN9A)
 
 Slides: 
 
