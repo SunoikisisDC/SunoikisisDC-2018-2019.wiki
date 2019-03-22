@@ -4,7 +4,7 @@ Thursday April 4, 17:00 - 18:15 CEST
 
 Convenor: Monica Berti (Universität Leipzig)
 
-YouTube link:
+YouTube link: [https://www.youtube.com/watch?v=hyqEsK_It-4](https://www.youtube.com/watch?v=hyqEsK_It-4)
 
 Slides: 
 
