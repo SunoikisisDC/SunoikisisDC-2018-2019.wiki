@@ -5,7 +5,7 @@ Thursday June 6, 17:00 - 18:15 CEST
 
 Convenors: Monica Berti (Universität Leipzig), Gabriel Bodard (Institute of Classical Studies London), Frank Grieshaber (Heidelberg Academy of Sciences and Humanities), Tamara Kalkhitashvili (Ilia State University)
 
-YouTube link:
+YouTube link: [https://www.youtube.com/watch?v=naQE34_er1s](https://www.youtube.com/watch?v=naQE34_er1s)
 
 Slides: 
 
