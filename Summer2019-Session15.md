@@ -4,7 +4,7 @@ Thursday July 11, 17:00 - 18:15 CEST
 
 Convenor: Caroline Schröder (university of the Pacific)
 
-YouTube link:
+YouTube link: [https://www.youtube.com/watch?v=Dym_AbSD25w](https://www.youtube.com/watch?v=Dym_AbSD25w)
 
 Slides: 
 
