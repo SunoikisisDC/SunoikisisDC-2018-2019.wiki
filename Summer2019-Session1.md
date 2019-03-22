@@ -10,20 +10,4 @@ Slides:
 
 ### Session outline
 
-*tba
-
-### Seminar readings
-
-*tba
-
-### Further reading
-
-*tba
-
-### Essay title
-
-*tba
-
-### Exercise
-
-*tba
+This session is an introduction to SunoikisisDC, which is an international consortium of Digital Classics programs running from 2014. The goal is to discuss results and topics offered so far and to provide new students and conveners with an introduction to the program of Summer semester 2019.
