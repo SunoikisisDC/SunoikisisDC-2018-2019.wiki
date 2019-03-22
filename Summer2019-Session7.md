@@ -4,7 +4,7 @@ Thursday May 16, 17:00 - 18:15 CEST
 
 Convenors: Katy K. Felkner (University of Oklahoma)
 
-YouTube link:
+YouTube link: [https://www.youtube.com/watch?v=quifgzITUnk](https://www.youtube.com/watch?v=quifgzITUnk)
 
 Slides: 
 
