@@ -4,7 +4,7 @@ Thursday June 20, 17:00 - 18:15 CEST
 
 Convenors: Gabriel Bodard (Institute of Classical Studies London) & Franziska Naether (Universität Leipzig/Stellenbosch University)
 
-YouTube link:
+YouTube link: [https://www.youtube.com/watch?v=hVcdJVPzU1s](https://www.youtube.com/watch?v=hVcdJVPzU1s)
 
 Slides: 
 
