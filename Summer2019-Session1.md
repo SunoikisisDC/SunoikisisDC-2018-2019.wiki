@@ -10,4 +10,4 @@ Slides:
 
 ### Session outline
 
-This session is an introduction to SunoikisisDC, which is an international consortium of Digital Classics programs running from 2014. The goal is to discuss results and topics offered so far and to provide new students and conveners with an introduction to the program of Summer semester 2019.
+This session is an introduction to [SunoikisisDC](https://sunoikisisdc.github.io/), which is an international consortium of Digital Classics programs running from 2014. The goal is to discuss results and topics offered so far and to provide new students and conveners with an introduction to the program of [Summer semester 2019](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer-2019:-DC).
