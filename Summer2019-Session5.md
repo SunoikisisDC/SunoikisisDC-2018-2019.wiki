@@ -4,7 +4,7 @@ Thursday May 2, 17:00 - 18:15 CEST
 
 Convenors: Angelos Barmpoutis & Eleni Bozia (University of Florida)
 
-YouTube link:
+YouTube link: [https://www.youtube.com/watch?v=Edwa7IV-xqs](https://www.youtube.com/watch?v=Edwa7IV-xqs)
 
 Slides: 
 
