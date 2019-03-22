@@ -4,7 +4,7 @@ Thursday May 9, 17:00 - 18:15 CEST
 
 Convenor: Eleni Bozia (University of Florida)
 
-YouTube link:
+YouTube link: [https://www.youtube.com/watch?v=bk0flGaigr0](https://www.youtube.com/watch?v=bk0flGaigr0)
 
 Slides: 
 
