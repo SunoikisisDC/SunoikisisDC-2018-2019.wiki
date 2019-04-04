@@ -32,6 +32,7 @@ GB will discuss case study of particular issues with application of imaging tech
 
 * Curse Tablets from Roman Britain: http://curses.csad.ox.ac.uk/
 * Magica Levantina: https://papyri.uni-koeln.de/magica-levantina/index.html
+* Léxico de magia y religión en los papiros mágicos griegos (LMPG): http://dge.cchs.csic.es/lmpg/
 * Thesaurus Defixionum Magdeburgensis (taken offline?)
 * A huge bibliography, especially on Late Antique Magic, is provided by the team of the Coptic Magical Papyri project; see http://www.coptic-magic.phil.uni-wuerzburg.de/index.php/bibliography/
 
