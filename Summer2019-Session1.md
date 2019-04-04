@@ -6,8 +6,6 @@ Convenor: Monica Berti (Universität Leipzig)
 
 YouTube link: [https://www.youtube.com/watch?v=hyqEsK_It-4](https://www.youtube.com/watch?v=hyqEsK_It-4)
 
-Slides: 
-
 ### Session outline
 
 This session is an introduction to [SunoikisisDC](https://sunoikisisdc.github.io/), which is an international consortium of Digital Classics programs running from 2014.
