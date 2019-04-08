@@ -10,7 +10,25 @@ Slides:
 
 ### Session outline
 
-*tba
+* Introduction
+    - Computational Linguistics and Digital Philology
+    - Collaboration vs Cooperation
+    - Defining Data Types and APIs for Scholarly Editing
+    - The Hermeneutical circle
+* Digital Ecdotics
+    - Representation of Textual Phenomena by TEI-XML 
+    - Representation of Textual Phenomena by Domain-Specific Languages
+    - Visual Presentation of Encoded Data
+    - Stemma Codicum and Alignment of Variants
+    - Querying Encoded Data
+* Digital Hermeneutics
+    - Linguistic and Stylistic Analyses
+    - Thematic Analysis
+    - Interdisciplinary Approaches to Philological Issues
+    - Semantic Querying
+* Conclusion
+    - Putting All Together
+    - Further Perspectives
 
 ### Seminar readings
 
