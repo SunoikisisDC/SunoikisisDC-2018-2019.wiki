@@ -7,6 +7,7 @@ Convenors: Federico Boschetti & Angelo Mario Del Grosso (Istituto di Linguistica
 YouTube link: [https://www.youtube.com/watch?v=cEPFCgfE6LA](https://www.youtube.com/watch?v=cEPFCgfE6LA)
 
 Slides: 
+[F. Boschetti and A.M. Del Grosso, _Digital Philology_](http://www.himeros.eu/docs/f_boschetti_a_delgrosso_leipzig2019.pdf)
 
 ### Session outline
 
