@@ -1,5 +1,5 @@
 ### Sunoikisis Digital Classics, Summer 2019
-## Session 1. Introduction to SunoikisisDC Spring 2019
+## Session 1. Introduction to SunoikisisDC Summer 2019
 Thursday April 4, 17:00 - 18:15 CEST
 
 Convenor: Monica Berti (Universität Leipzig)
