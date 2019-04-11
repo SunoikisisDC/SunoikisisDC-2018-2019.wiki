@@ -8,7 +8,7 @@ Provisional programme:
 2. **Thu, April 11**: [Digital Philology](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session2) (Federico Boschetti and Angelo Mario Del Grosso)
 3. **Thu, April 18**: [Digital Scholarly Edition: Needs, Experiences, Possibilities](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session3) (Neven Jovanović)
 4. **Thu, April 25**: NO SESSION
-5. **Thu, May 2**: [Programming for Humanistis](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session5) (Angelos Barmpoutis and Eleni Bozia)
+5. **Thu, May 2**: [Programming for Humanists](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session5) (Angelos Barmpoutis and Eleni Bozia)
 6. **Thu, May 9**: [Stylometric Analysis of Greek, Using Vocabulary, Grammar, and Syntax](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session6) (Eleni Bozia)
 7. **Thu, May 16**: [Servius: An Object-Oriented Approach](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session7) (Katy K. Felkner) 
 8. **Thu, May 23**: [Peripleo and Linked Open Data (OAD) for Archaeology](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session8) (Chiara Palladino)
