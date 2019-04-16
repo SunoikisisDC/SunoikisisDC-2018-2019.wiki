@@ -44,10 +44,10 @@ _Edition ist die erschließende Wiedergabe historischer Dokumente._ This is Patr
 + [RIDE. A Review Journal for Scholarly Digital Editions](https://ride.i-d-e.de/)
 
 
-### Essay title
+### Essay
 
-*tba
+Reviewing a digital scholarly edition.
 
 ### Exercise
 
-*tba
+Explore one of digital scholarly editions listed in Sahle's or Franzini's catalogue. Write a review of it (see "Essay" above) following the RIDE journal ["Criteria for Reviewing Scholarly Digital Editions"](https://ride.i-d-e.de/reviewers/catalogue-criteria-for-reviewing-digital-editions-and-resources/).
