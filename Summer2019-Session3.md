@@ -32,12 +32,16 @@ _Edition ist die erschließende Wiedergabe historischer Dokumente._ This is Patr
 
 
 ### Seminar readings
-
-*tba
++ Greta Franzini, [A Catalogue of Digital Editions](https://github.com/gfranzini/digEds_cat/)
++ MLA Committee on Scholarly Editions, [MLA Statement on the Scholarly Edition in the Digital Age](https://www.mla.org/content/download/52050/1810116/rptCSE16.pdf), Web publication, May 2016.
++ Patrick Sahle, [Catalog of digital scholarly editions](http://www.digitale-edition.de/)
++ Patrick Sahle, ["What is a Scholarly Digital Edition?"](http://dx.doi.org/10.11647/OBP.0095.02) in Matthew James Driscoll and Elena Pierazzo (eds.),  [Digital Scholarly Editing: Theories and Practices](https://www.openbookpublishers.com/product/483), Open Book Publishers, 2016.
 
 ### Further reading
 
-*tba
++ Matthew James Driscoll and Elena Pierazzo (eds.),  [Digital Scholarly Editing: Theories and Practices](https://www.openbookpublishers.com/product/483), Open Book Publishers, 2016.
++ [RIDE. A Review Journal for Scholarly Digital Editions](https://ride.i-d-e.de/)
+
 
 ### Essay title
 
