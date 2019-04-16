@@ -16,9 +16,9 @@ _Edition ist die erschließende Wiedergabe historischer Dokumente._ This is Patr
 1. A scholarly edition: two examples
 2. Why do we need scholarly editions?
 3. Digital scholarly editions (DSE)
-  + Definitions
-  + (Fundamental) requirements
-  + Tools?
+  + Definitions: erschließende Wiedergabe in the digital medium
+  + (Fundamental) requirements: explicit and retrievable knowledge
+  + Tools...?
 4. DSE examples - how to find them?
   + Greta Franzini's [A Catalogue of Digital Editions](https://github.com/gfranzini/digEds_cat/)
   + Patrick Sahle's [Catalog of digital scholarly editions](http://www.digitale-edition.de/)
