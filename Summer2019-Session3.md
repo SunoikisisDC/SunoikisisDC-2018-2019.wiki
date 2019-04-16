@@ -39,6 +39,7 @@ _Edition ist die erschließende Wiedergabe historischer Dokumente._ This is Patr
 
 ### Further reading
 
++ Christopher Blackwell and Christine Roughan and Neel Smith. ["Citation and Alignment: Scholarship Outside and Inside the Codex."](http://repository.upenn.edu/mss_sims/vol1/iss1/2) Manuscript Studies: A Journal of the Schoenberg Institute for Manuscript Studies 1, no. 1 (2016): 5-27. https://muse.jhu.edu/ (accessed April 16, 2019).
 + Matthew James Driscoll and Elena Pierazzo (eds.),  [Digital Scholarly Editing: Theories and Practices](https://www.openbookpublishers.com/product/483), Open Book Publishers, 2016.
 + [RIDE. A Review Journal for Scholarly Digital Editions](https://ride.i-d-e.de/)
 
