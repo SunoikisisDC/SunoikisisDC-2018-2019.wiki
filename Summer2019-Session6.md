@@ -16,8 +16,11 @@ This module will present text analysis and visualization tools. We will discuss 
 **A. Text and Data Visualization**
 
 https://dhs.stanford.edu/algorithmic-literacy/using-word-clouds-for-topic-modeling-results/
+
 http://dh101.humanities.ucla.edu/?page_id=40
+
 http://dh101.humanities.ucla.edu/?page_id=46
+
 http://www.themacroscope.org/?page_id=362 (discussion on word clouds)
 
 **B. Stylometric Analysis**
