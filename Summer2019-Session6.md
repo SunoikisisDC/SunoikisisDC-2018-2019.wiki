@@ -33,7 +33,7 @@ Making Hit Music into Science
 
 http://news.bbc.co.uk/2/hi/5083986.stm?ls
 
-**C. Customized Metrics **
+**C. Customized Metrics**
 
 E. Bozia. 2016. Atticism: the language of 5th-century oratory or a quantifiable stylistic phenomenon? In Celano, G. (ed.) Special Issue on Treebanks. Open Linguistics 2.1.
 https://doi.org/10.1515/opli-2016-0029
