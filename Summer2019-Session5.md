@@ -33,7 +33,7 @@ Angelos Barmpoutis “Integrating algebra, geometry, music, 3D art, and technolo
 
 Reflect on the main seminar reading “Learning Programming Languages as Shortcuts to Natural Language Token Replacements” and try to explore the following question: Can any natural language be mapped to the syntax of a particular programming language? How can we overcome the observed limitations?
 
-### Exercise
+### Exercises
 
 1) Transcribe a small part of a dialog from a theatrical play (for example an ancient Greek drama or a Shakespearean play) using the example presented in this seminar. This exercise can also work as a class activity by asking the students to complete this task using different sections of the same play or different plays of their preference. 
 
