@@ -6,7 +6,7 @@ Convenors: Angelos Barmpoutis & Eleni Bozia (University of Florida)
 
 YouTube link: [https://www.youtube.com/watch?v=Edwa7IV-xqs](https://www.youtube.com/watch?v=Edwa7IV-xqs)
 
-[Slides[(https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/blob/master/SS2019_Session5_ProgrammingForHumanists.pdf) 
+[Slides](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/blob/master/SS2019_Session5_ProgrammingForHumanists.pdf) 
 
 ### Session outline
 
