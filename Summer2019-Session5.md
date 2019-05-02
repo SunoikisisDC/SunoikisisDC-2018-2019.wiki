@@ -16,6 +16,7 @@ In this presentation we would like to discuss a novel method for integrating cod
 
 A novel text-editing tool will be presented that allows Humanities students and scholars to read computer code as a text written in a natural language of their preference. This enables Humanities scholars with limited or no prior knowledge of computer programming to read computer code in the form of a list of procedural instructions expressed in a natural language. More importantly, the proposed method motivates students and scholars to express interest in the content of the text, especially if the natural language used is related to their discipline.
 
+The tool is available at: [https://research.dwi.ufl.edu/projects/emoticoding](https://research.dwi.ufl.edu/projects/emoticoding)
 
 ### Seminar readings
 
