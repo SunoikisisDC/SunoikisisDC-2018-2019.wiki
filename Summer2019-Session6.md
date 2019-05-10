@@ -6,7 +6,7 @@ Convenor: Eleni Bozia (University of Florida)
 
 YouTube link: [https://www.youtube.com/watch?v=bk0flGaigr0](https://www.youtube.com/watch?v=bk0flGaigr0)
 
-Slides: 
+[Slides](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/blob/master/SS2019_Session6_Stylometry.pdf)
 
 ### Session outline
 
