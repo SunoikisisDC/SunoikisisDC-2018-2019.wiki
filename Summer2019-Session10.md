@@ -15,7 +15,7 @@ In this session we shall discuss issues of dating and date expressions in the an
 
 ### Seminar readings
 
-*tba
+* tba
 
 ### Further reading
 
@@ -25,8 +25,8 @@ In this session we shall discuss issues of dating and date expressions in the an
 
 ### Essay title
 
-*tba
+* tba
 
 ### Exercise
 
-*tba
+* tba
