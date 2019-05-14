@@ -19,7 +19,7 @@ In this session we shall discuss issues of dating and date expressions in the an
 
 ### Further reading
 
-* A.E. Samuel. 1972. *Greek and Roman Chronology. Calendars and Years in Classical Antiquity. München: C.H. Beck.
+* A.E. Samuel. 1972. *Greek and Roman Chronology. Calendars and Years in Classical Antiquity*. München: C.H. Beck.
 * C.H. George. 2014. *Expressions of Time in Ancient Greece*. Cambridge: Cambridge University Press (introduction).
 * Adam Rabinowitz et al. 2016. "Making Sense of the Ways We Make Sense of the Past: The PeriodO Project." __BICS__ 59.2 (2016), pp. 42-55. Available: https://onlinelibrary.wiley.com/doi/full/10.1111/j.2041-5370.2016.12037.x
 
