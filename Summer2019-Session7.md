@@ -6,7 +6,7 @@ Convenors: Katy Felkner (University of Oklahoma)
 
 YouTube link: [https://www.youtube.com/watch?v=quifgzITUnk](https://www.youtube.com/watch?v=quifgzITUnk)
 
-Slides: 
+Slides: https://drive.google.com/file/d/1N1TGAPV-EhZ88XI4x8ei4S2m1Ylj169X/view?usp=sharing
 
 ### Session outline
 
@@ -43,7 +43,9 @@ Hugh Cayless, Modeling Servius for the Digital Latin Library: https://hcayless.g
 
 ### Further reading
 
-None - the two documents above are the most relevant stuff.
+More about the LDLT: https://digitallatin.org/library-digital-latin-texts
+More about the DLL project: https://digitallatin.org/about-project
+Recent blog post with updates on LDLT work: https://digitallatin.org/blog/updates-ldlt
 
 ### Essay title
 
