@@ -46,6 +46,7 @@ Slides: https://drive.google.com/file/d/1N1TGAPV-EhZ88XI4x8ei4S2m1Ylj169X/view?u
 * More about the LDLT: [https://digitallatin.org/library-digital-latin-texts](https://digitallatin.org/library-digital-latin-texts)
 * More about the DLL project: [https://digitallatin.org/about-project](https://digitallatin.org/about-project)
 * Recent blog post with updates on LDLT work: [https://digitallatin.org/blog/updates-ldlt](https://digitallatin.org/blog/updates-ldlt)
+
 ### Essay title
 
 *tba
