@@ -38,8 +38,8 @@ Slides: https://drive.google.com/file/d/1N1TGAPV-EhZ88XI4x8ei4S2m1Ylj169X/view?u
 
 ### Seminar readings
 
-TEI Gentle Intro. to XML: https://www.tei-c.org/release/doc/tei-p5-doc/en/html/SG.html
-Hugh Cayless, Modeling Servius for the Digital Latin Library: https://hcayless.github.io/digital-servius-SCS/digital-servius.html
+* TEI Gentle Intro. to XML: [https://www.tei-c.org/release/doc/tei-p5-doc/en/html/SG.html](https://www.tei-c.org/release/doc/tei-p5-doc/en/html/SG.html)
+* Hugh Cayless, Modeling Servius for the Digital Latin Library: [https://hcayless.github.io/digital-servius-SCS/digital-servius.html](https://hcayless.github.io/digital-servius-SCS/digital-servius.html)
 
 ### Further reading
 
