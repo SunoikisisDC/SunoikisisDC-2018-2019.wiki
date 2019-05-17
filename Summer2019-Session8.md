@@ -10,7 +10,15 @@ Slides:
 
 ### Session outline
 
-*tba
+This session will illustrate an experiment using Linked Open Data to research cultural heritage sites in the classroom. In the course of the semester, we created several student projects focusing on specific sites by collecting data from LOD-based resources in Archaeology and Cultural Heritage in general. We used Peripleo, a Linked Open Data search engine, to navigate into the complexity of several databases and to leverage the difficulty of linking together very different resources. 
+In the first part of the session, we will shortly introduce the essential concepts of Linked Open Data and how Peripleo uses this technology to connect cultural heritage databases compliant to the same standard. We will give insights into four projects of students, focusing on different sites. Finally, we will draw some conclusions on the usefulness of this technology as a way for enhancing student research based on Linked Data, and will focus on some issues in currently available resources.
+
+* Introduction to Linked Open Data 
+* The Pelagios Project 
+* Peripleo 2.0: A Linked Open Data search Engine 
+* Peripleo and LOD in the classroom: an experiment in Classical Archaeology
+* Student projects: Alexandria in Egypt, Herculaneum, Ostia Antica, Eleusis
+* Conclusions and feedback
 
 ### Seminar readings
 
@@ -28,8 +36,10 @@ Slides:
 ### Exercise and Essay title
 
 **Tell a story with material culture**
-1. Look up a site on Peripleo.
-Hint: Use the instructions on “How to search Archaeological Objects through Linked Open Data”, below, to help yourself navigate through the various resources.
+1. Look up a site on Peripleo.  
+
+Hint: Check out the instructions on [How to search Archaeological Objects through Linked Open Data](https://docs.google.com/document/d/1Ev8HV8mE6YhQyxgj93721ZRzGoJbgufegm24UlZj2sU/edit?usp=sharing), to help yourself navigate through the various resources. 
+ 
 2. Choose five objects that represent some historical information about that place, for example: 
 * A monument 
 * A mosaic or painting 
@@ -38,8 +48,10 @@ Hint: Use the instructions on “How to search Archaeological Objects through Li
 * An inscription
 * Pottery 
 * A sculpture 
-* An extensive reference in a Classical text 
+* An extensive reference in a Classical text  
+
 Remember the chronological information for the objects you selected: not all of them may belong to the same historical period! 
+
 3. Create a schematic card for each item with the essential information about it: you have to include at least: 
 * Name or title of the object (name of the author and work for references to Classical texts) 
 * Date (or date range) 
@@ -47,5 +59,5 @@ Remember the chronological information for the objects you selected: not all of 
 * Image or text citation
 * Site of finding  
 * Site or museum/archive of preservation  
-* Source URL 
+* Source URL  
 4. Write a short paper, explaining how and why each of these objects tells something about the history of that place. Include the item cards.  
