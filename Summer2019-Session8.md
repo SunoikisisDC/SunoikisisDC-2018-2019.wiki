@@ -29,6 +29,7 @@ In the first part of the session, we will shortly introduce the essential concep
 
 ### Further reading
 
+* Tim Berners-Lee. 2006. [Linked Data](https://www.w3.org/DesignIssues/LinkedData.html). W3C.org. 
 * Gabriel Mckee. 2019. [The Map as a Search Box: Using Linked Data to Create a Geographic Discovery System](https://ejournals.bc.edu/index.php/ital/article/view/10592/pdf). In Information Technology and Libraries, 38(1), 40-52. https://doi.org/10.6017/ital.v38i1.10592.
 * Keith May, Ceri Binding, Doug Tudhope. 2015. [Barriers and Opportunities for Linked Open Data Use in Archaeology and Cultural Heritage](https://journals.ub.uni-heidelberg.de/index.php/arch-inf/article/view/26162). Archäologische Informationen, 38: 173-184. 
 * Sean Bechhofer et al. 2013. [Why Linked Data is not Enough for Scientists](https://www.sciencedirect.com/science/article/pii/S0167739X11001439). Future Generation Computer Systems, 29(2): 599-611.
