@@ -29,6 +29,7 @@ In the first part of the session, we will shortly introduce the essential concep
 
 ### Further reading
 
+* See also the previous SunoikisisDC session on [Linked Open Data for Cultural Heritage](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Session-6.-Linked-Open-Data-for-Cultural-Heritage), hosted by Valeria Vitale, Gabriel Bodard, Hugh Cayless, Tom Elliott, Andrew Meadows, Jonathan Prag, Charlotte Tupman.
 * Tim Berners-Lee. 2006. [Linked Data](https://www.w3.org/DesignIssues/LinkedData.html). W3C.org. 
 * Gabriel Mckee. 2019. [The Map as a Search Box: Using Linked Data to Create a Geographic Discovery System](https://ejournals.bc.edu/index.php/ital/article/view/10592/pdf). In Information Technology and Libraries, 38(1), 40-52. https://doi.org/10.6017/ital.v38i1.10592.
 * Keith May, Ceri Binding, Doug Tudhope. 2015. [Barriers and Opportunities for Linked Open Data Use in Archaeology and Cultural Heritage](https://journals.ub.uni-heidelberg.de/index.php/arch-inf/article/view/26162). Archäologische Informationen, 38: 173-184. 
