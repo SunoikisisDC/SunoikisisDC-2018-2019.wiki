@@ -6,7 +6,7 @@ Convenor: Chiara Palladino (Furman University)
 
 YouTube link: [https://www.youtube.com/watch?v=eIlQkwluN9A](https://www.youtube.com/watch?v=eIlQkwluN9A)
 
-Slides: 
+Slides: https://docs.google.com/presentation/d/1y-JiK0MTdNbKKVtivseVrv0B7PlnakGXcgj-7w5GdRQ/edit?usp=sharing
 
 ### Session outline
 
