@@ -21,7 +21,7 @@ In this session we shall discuss issues of dating and date expressions in the an
 ### Further reading
 
 * C.H. George. 2014. *Expressions of Time in Ancient Greece*. Cambridge: Cambridge University Press (introduction).
-* M. Berti (ed.). 2017. Epigraphy Edit-a-thon. Editing chronological and geographic data in ancient inscriptions (University of Leipzig, April 20-22, 2016). Available: [http://ul.qucosa.de/landing-page/?tx_dlf[id]=http%3A%2F%2Ful.qucosa.de%2Fapi%2Fqucosa%253A15416%2Fmets](http://ul.qucosa.de/landing-page/?tx_dlf[id]=http%3A%2F%2Ful.qucosa.de%2Fapi%2Fqucosa%253A15416%2Fmets)
+* M. Berti (ed.). 2017. Epigraphy Edit-a-thon. Editing chronological and geographic data in ancient inscriptions (University of Leipzig, April 20-22, 2016). Available: [http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-220763](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-220763)
 * S. Štuhec. 2019. "DEFC chronology and PeriodO. Defining and linking archaeological periods." Digitizing Early Farming Cultures (posted on May 22, 2019). Available: [https://defc.acdh.oeaw.ac.at/blog/post05/](https://defc.acdh.oeaw.ac.at/blog/post05/)
 
 ### Essay title
