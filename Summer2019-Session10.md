@@ -13,10 +13,18 @@ Slides:
 
 In this session we shall discuss issues of dating and date expressions in the ancient world, and editorial and digital approaches to finding, interpreting, encoding and exploiting these dates. We shall begin with a few case studies from different ancient cultures and disciplines, and then discuss in a bit more details a few digital approaches, including text encoding, named entity recognition, and ontologies and vocabularies for date and time.
 
+* Introduction: Chronology and dating in ancient world
+* Case-study: Prosopography
+* Case-study: Epigraphy
+* Case-study: Textual Sources
+* Text encoding: TEI custom date
+* NER for date expressions
+* Date ontologies: GODOT
+
 ### Seminar readings
 
 * Adam Rabinowitz et al. 2016. "Making Sense of the Ways We Make Sense of the Past: The PeriodO Project." BICS 59.2 (2016), pp. 42-55. Available: https://onlinelibrary.wiley.com/doi/full/10.1111/j.2041-5370.2016.12037.x
-* A.E. Samuel. 1972. *Greek and Roman Chronology. Calendars and Years in Classical Antiquity*. München: C.H. Beck.
+* A.E. Samuel. 1972. *Greek and Roman Chronology. Calendars and Years in Classical Antiquity*. München: C.H. Beck (preface)
 
 ### Further reading
 
@@ -31,6 +39,6 @@ In this session we shall discuss issues of dating and date expressions in the an
 ### Exercise
 
 Try to encode in TEI XML the following date expressions, and bring to discuss with your seminar group:
-* Throughout the reign of Constantine the Great
-* Inscription probably dates to the latter half of the reign of Tiberius
+* Throughout the reign of Constantine the Great.
+* Inscription probably dates to the latter half of the reign of Tiberius.
 * Dated xx37, but we don’t know which century. Probably within last 200 years.
