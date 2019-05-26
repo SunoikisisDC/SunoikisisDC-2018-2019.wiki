@@ -30,4 +30,7 @@ In this session we shall discuss issues of dating and date expressions in the an
 
 ### Exercise
 
-* tba
+Try to encode in TEI XML the following date expressions, and bring to discuss with your seminar group:
+* Throughout the reign of Constantine the Great
+* Inscription probably dates to the latter half of the reign of Tiberius
+* Dated xx37, but we don’t know which century. Probably within last 200 years.
