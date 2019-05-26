@@ -13,7 +13,7 @@ Provisional programme:
 7. **Thu, May 16**: [Servius: An Object-Oriented Approach](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session7) (Katy K. Felkner) 
 8. **Thu, May 23**: [Peripleo and Linked Open Data (OAD) for Archaeology](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session8) (Chiara Palladino)
 9. **Thu, May 30**: NO SESSION (Ascension Thursday)
-10. **Thu, June 6**: [Digital Representations of Date and Time](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session10) (Monica Berti, Gabriel Bodard, Frank Grieshaber, Tamara Kalkhitashvili)
+10. **Thu, June 6**: [Digital Representations of Ancient Dates](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session10) (Monica Berti, Gabriel Bodard, Frank Grieshaber, Tamara Kalkhitashvili)
 11. **Thu, June 13**: [From Annotated Text to Vocabulary Exercises](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session11) (Neven Jovanović and the University of Zagreb Sunoikisis Class)
 12. **Thu, June 20**: [Digital Methods and Ancient Magic](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session12) (Gabriel Bodard and Franziska Naether)
 13. **Thu, June 27**: [Diverse Comparative Studies and the Digital Classicist Work: Greek/grc, Portuguese/por and Brazilian Sign Language/bzs (LIBRAS)](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/wiki/Summer2019-Session13) (Anise Ferreira, Caio Camargo, Michel Reis & Henrique Guimarães, UNESP)
