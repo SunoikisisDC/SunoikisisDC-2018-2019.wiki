@@ -1,6 +1,6 @@
 Platão, Apologia de Sócrates. Tradução José Trindade Santos, (Lisboa: Imprensa Nacional e Casa da Moeda, 1983
 
-    Fui junto de um daqueles que aparentavam ser sábios, pensando que aí [21c] — ou em parte alguma — poderia contradizer a resposta do oráculo, objectando-lhe: «Eis um homem mais sábio que eu. Porque disseste que era eu o mais sábio?» Mas, ao examinar o homem com quem se passou isto — não preciso de o nomear, era um dos nossos estadistas — e, conversando com ele, homens de Atenas, achei que parecia a muitos outros ser sabedor e, sobretudo, a si próprio, mas não o era. De seguida, tentei mostrar-lhe como ele desejava ser sábio, mas não era.
+Fui junto de um daqueles que aparentavam ser sábios, pensando que aí [21c] — ou em parte alguma — poderia contradizer a resposta do oráculo, objectando-lhe: « Eis um homem mais sábio que eu. Porque disseste que era eu o mais sábio?» Mas, ao examinar o homem com quem se passou isto — não preciso de o nomear, era um dos nossos estadistas — e, conversando com ele, homens de Atenas, achei que parecia a muitos outros ser sabedor e, sobretudo, a si próprio, mas não o era. De seguida, tentei mostrar-lhe como ele desejava ser sábio, mas não era.
 [21d] Com isto, tornei-me detestado por muitos dos presentes e, ao afastar-me dali, pensei que era por ser mais sábio que aquele homem. Pois é possível que nenhum de nós saiba nada do que é bom e belo, mas, enquanto ele julga saber algo, eu, como nada sei, nada julgo saber. E nisto parece-me que sou um pouco mais sábio que ele por não julgar saber as coisas que não sei.
 
 
