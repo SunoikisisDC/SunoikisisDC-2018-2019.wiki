@@ -39,7 +39,16 @@ In this session we shall discuss issues of dating and date expressions in the an
 
 ### Exercise
 
-Try to encode in TEI XML the following date expressions, and bring to discuss with your seminar group:
-* Throughout the reign of Constantine the Great.
-* Inscription probably dates to the latter half of the reign of Tiberius.
-* Dated xx37, but we don’t know which century. Probably within last 200 years.
+1. Try to encode in TEI XML the following date expressions, and bring to discuss with your seminar group:
+Throughout the reign of Constantine the Great
+ * Inscription probably dates to the latter half of the reign of Tiberius
+ * Dated xx37, but we don’t know which century. Probably within last 200 years.
+ * In the year 6960 since the creation of the World.
+   * Does the fact that this is from http://iospe.kcl.ac.uk/5.1.html change your answer?
+ * In the Georgian dating system, Indiction 13, year რპდ (184). (Where the indiction is a 532 year cycle, and time is measured from the creation of the world in 5604 BCE.)
+<details> 
+<summary>Expand this for the Gregorian year if you need help</summary>
+         964 C.E.
+</details>
+
+2. Add exercise for Godot
