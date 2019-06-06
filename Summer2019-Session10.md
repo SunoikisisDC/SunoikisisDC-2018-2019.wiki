@@ -27,7 +27,7 @@ In this session we shall discuss issues of dating and date expressions in the an
 * F. Grieshaber. 2017. "GODOT. Graph of dated objects and texts building a chronological gazetteer for antiquity." In M. Berti (ed.) *Epigraphy Edit-a-thon. Editing chronological and geographic data in ancient inscriptions* (University of Leipzig, April 20-22, 2016). Available: [http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-221532](http://nbn-resolving.de/urn:nbn:de:bsz:15-qucosa-221532)
 
 ### Further reading
-* M. Brosset. 1868. *Etudes de chronologie technique*. St. Pétersbourg
+* M. Brosset. 1868. *Etudes de chronologie technique*. St. Pétersbourg. Available: [https://reader.digitale-sammlungen.de/de/fs1/object/display/bsb10500793_00001.html](https://reader.digitale-sammlungen.de/de/fs1/object/display/bsb10500793_00001.html)
 * M. Tarxnisvili. 1955. *Geschichte der kirchlichen georgischen Literatur* auf Grund des ersten Bandes der georgischen Literaturgeschichte von K[orneli] Kekelidze bearbeitet von P. Michael Tarchnisvili in Verbindung mit Dr. Julius Aßfalg (= Studi e testi 185). Città del Vaticano, p. 31
 * A.E. Samuel. 1972. *Greek and Roman Chronology. Calendars and Years in Classical Antiquity*. München: C.H. Beck (preface)
 * C.H. George. 2014. *Expressions of Time in Ancient Greece*. Cambridge: Cambridge University Press (introduction)
