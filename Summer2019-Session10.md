@@ -46,7 +46,7 @@ In this session we shall discuss issues of dating and date expressions in the an
  * Dated xx37, but we don’t know which century. Probably within last 200 years.
  * In the year 6960 since the creation of the World.
    * Does the fact that this is from http://iospe.kcl.ac.uk/5.1.html change your answer?
- * In the Georgian dating system, Indiction 13, year რპდ (184). (Where the indiction is a 532 year cycle, and time is measured from the creation of the world in 5604 BCE.)
+ * In the Georgian dating system, Indiction 13, year __რპდ__ (184). (Where the indiction is a 532 year cycle, and time is measured from the creation of the world in 5604 BCE.)
 <details> 
 <summary>Expand this for the Gregorian year if you need help</summary>
          964 C.E.
