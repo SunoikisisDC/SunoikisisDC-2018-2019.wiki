@@ -7,7 +7,7 @@ Convenors: Monica Berti (Universität Leipzig), Gabriel Bodard (Institute of Cla
 
 YouTube link: [https://www.youtube.com/watch?v=naQE34_er1s](https://www.youtube.com/watch?v=naQE34_er1s)
 
-Slides: 
+[Slides[(https://docs.google.com/presentation/d/1BLLM389mrX4tJ_Kh0NQH8PV9TXJyAVssWnNU4jlA3Ic/edit#slide=id.p) 
 
 ### Session outline
 
