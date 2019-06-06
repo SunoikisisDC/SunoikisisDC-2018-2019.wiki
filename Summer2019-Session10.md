@@ -19,7 +19,7 @@ In this session we shall discuss issues of dating and date expressions in the an
 * Case-study: Textual Sources
 * Text encoding: TEI custom date
 * NER for date expressions
-* Date ontologies: GODOT
+* Date ontologies: [GODOT](https://godot.date/home)
 
 ### Seminar readings
 
