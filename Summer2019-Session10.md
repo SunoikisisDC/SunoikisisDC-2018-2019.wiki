@@ -52,4 +52,4 @@ In this session we shall discuss issues of dating and date expressions in the an
          964 C.E.
 </details>
 
-2. Add exercise for Godot
+2. [Find the exercise for Godot at this link](https://docs.google.com/document/d/1NEn3h8x1wa4h2BON7IpKC5jm-rd4kX2dSdOs3QT3jhY).
