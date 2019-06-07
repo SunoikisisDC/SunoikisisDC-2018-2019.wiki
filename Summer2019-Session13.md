@@ -60,4 +60,4 @@ _Ancient texts and translations_
 
 ### Exercise
 
-Choose the passages from Plato in your own language or in languages that you are familiar with and try to align them to one of the Portuguese translations (passages available at https://docs.google.com/document/d/14iPtzkFZSozbRvFskXYInT_8Cat5KK4mfHbzspqq-t8/edit?usp=sharing)
+Get the correspondent passages from Plato in your own language or in languages that you are familiar with and try to align them to one of the Portuguese translations (passages available at https://docs.google.com/document/d/14iPtzkFZSozbRvFskXYInT_8Cat5KK4mfHbzspqq-t8/edit?usp=sharing)
