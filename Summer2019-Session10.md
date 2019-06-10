@@ -7,7 +7,7 @@ Convenors: Monica Berti (Universität Leipzig), Gabriel Bodard (Institute of Cla
 
 YouTube link: [https://www.youtube.com/watch?v=naQE34_er1s](https://www.youtube.com/watch?v=naQE34_er1s)
 
-[Slides](https://docs.google.com/presentation/d/1BLLM389mrX4tJ_Kh0NQH8PV9TXJyAVssWnNU4jlA3Ic/edit#slide=id.p) 
+[Slides](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/blob/master/SS2019_Session10_AncientDates.pdf) 
 
 ### Session outline
 
