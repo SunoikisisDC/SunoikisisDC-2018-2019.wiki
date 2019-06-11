@@ -14,7 +14,7 @@ Slides:
 
 ### Seminar readings
 
-*tba
+* Github repository with scripts and materials: [sunoikisis2019zg-eklogai](https://github.com/nevenjovanovic/sunoikisis2019zg-eklogai)
 
 ### Further reading
 
