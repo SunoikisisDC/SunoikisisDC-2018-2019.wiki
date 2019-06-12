@@ -6,7 +6,7 @@ Convenors: [Neven Jovanović](http://orcid.org/0000-0002-9119-399X) and the Suno
 
 YouTube link: [https://www.youtube.com/watch?v=F1b5xsNKWBg](https://www.youtube.com/watch?v=F1b5xsNKWBg)
 
-Slides: 
+Slides: [in our Github repository](https://github.com/nevenjovanovic/sunoikisis2019zg-eklogai/blob/master/slides-xelatex/20190613-sunoikisis-zg.pdf) (PDF)
 
 ### Session outline
 
