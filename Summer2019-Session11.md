@@ -10,7 +10,15 @@ Slides:
 
 ### Session outline
 
-*tba
+Starting from a set of morphologically annotated and lemmatized short texts in Greek, we will explain and demonstrate how to use [BaseX](http://basex.org/) and [XQuery](https://en.wikibooks.org/wiki/XQuery) to produce [Anki](https://apps.ankiweb.net/) spaced repetition vocabulary exercises.
+
+We will use the [Dickinson College Core Vocabulary](http://dcc.dickinson.edu/vocab/core-vocabulary) list to identify basic vocabulary, that is, the words most frequent in ancient Greek texts usually read today.
+
+1. Introduction
+2. Materials, methods, and tools
+3. Demonstration (results)
+4. Discussion
+
 
 ### Seminar readings
 
@@ -18,12 +26,18 @@ Slides:
 
 ### Further reading
 
-*tba
+* [Anki 2.1 User Manual](https://apps.ankiweb.net/docs/manual.html)
+* [Arethusa Treebank Editor](https://www.perseids.org/tools/arethusa/app/#/)
+* [BaseX documentation](http://docs.basex.org)
+* [Dickinson College Core Vocabulary](http://dcc.dickinson.edu/vocab/core-vocabulary)
+* Melton, J., Buxton, S. (2006). Querying XML : XQuery, XPath, and SQL/XML in context. Amsterdam [etc.]: Margan Kaufmann. ISBN: 1558607110 9781558607118
+* Walmsley, P. (2007). Xquery - search across a variety of XML data.. O'Reilly. ISBN: 978-0-596-00634-1
 
 ### Essay title
 
-*tba
+* Prepare a brief report about exercises (see below)
 
 ### Exercise
 
-*tba
+* Install BaseX and Anki, clone our Github repository, replicate the databases, run the scripts, and, where appropriate, import results into Anki
+* Experiment with learning vocabulary with Anki for a week, doing a session every day
