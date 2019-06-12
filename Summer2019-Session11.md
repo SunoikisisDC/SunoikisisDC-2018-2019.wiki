@@ -35,7 +35,7 @@ We will use the [Dickinson College Core Vocabulary](http://dcc.dickinson.edu/voc
 
 ### Essay title
 
-* Prepare a brief report about exercises (see below)
+* Prepare a brief report about the exercises (see below)
 
 ### Exercise
 
