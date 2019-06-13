@@ -10,7 +10,7 @@ Slides: [in our Github repository](https://github.com/nevenjovanovic/sunoikisis2
 
 ### Session outline
 
-Starting from a set of morphologically annotated and lemmatized short texts in Greek, we will explain and demonstrate how to use [BaseX](http://basex.org/) and [XQuery](https://en.wikibooks.org/wiki/XQuery) to produce [Anki](https://apps.ankiweb.net/) spaced repetition vocabulary exercises.
+Starting from a set of morphologically annotated and lemmatized short texts in Greek (from a [Greek reader](http://croala.ffzg.unizg.hr/eklogai/) prepared by members of the Department of Classical Philology, University of Zagreb), we will explain and demonstrate how to use [BaseX](http://basex.org/) and [XQuery](https://en.wikibooks.org/wiki/XQuery) to produce [Anki](https://apps.ankiweb.net/) spaced repetition vocabulary exercises.
 
 We will use the [Dickinson College Core Vocabulary](http://dcc.dickinson.edu/vocab/core-vocabulary) list to identify basic vocabulary, that is, the words most frequent in ancient Greek texts usually read today.
 
