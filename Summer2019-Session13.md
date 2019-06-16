@@ -16,7 +16,7 @@ The other study approaches the acting of the digital classicist, showing how to 
 * Introduction 
 * Digital resources for Portuguese and Brazilian Sign Language (BLS) in translations, focusing on middle voice of Greek verbs
 * Using Partitur-EXMARaLDA with oral interviews and the analysis of digital humanities/classics work
-* Using Ugarit and Alpheios: contrasting ancient Greek prose translations
+* Using iAligner, Ugarit, and Alpheios: contrasting ancient Greek translations
 
 
 ### Seminar readings
