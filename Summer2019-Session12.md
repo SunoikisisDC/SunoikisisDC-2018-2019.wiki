@@ -11,14 +11,14 @@ Slides:
 ### Session outline
 
 1. What is Magic? Between the unidentifiable and finding working definitions. 
-G. Bodard and F. Naether will summarize briefly the issues in defining magic from emic (= internal) and etic (= external, sometimes modern) viewpoints. Especially early modern classifications are highly problematic in regard of the ancient world. Some examples will be presented, using sources from ancient Egypt, Greece and Rome. 
+Gabriel Bodard and Franziska Naether will summarize briefly the issues in defining magic from emic (= internal) and etic (= external, sometimes modern) viewpoints. Especially early modern classifications are highly problematic in regard of the ancient world. Some examples will be presented, using sources from ancient Egypt, Greece and Rome. 
 
 2. How to find magic in the internet? 
 Magical texts are collected in a special part of the Trismegistos Database: https://www.trismegistos.org/magic/
-A short introduction into this tool by F. Naether
+A short introduction into this tool by Franziska Naether
 
 3. How to digitize magical texts and objects? 
-GB will describe three experiments with the application of various technologies to study magical texts (papyri, amulets, curse tablets), incluing EpiDoc markup, translation alignment, Treebanking, palaeographical annotation, advanced imaging technologies; including discussions of the magic-specific elements in the text.
+Gabriel Bodard will describe three experiments with the application of various technologies to study magical texts (papyri, amulets, curse tablets), incluing EpiDoc markup, translation alignment, Treebanking, palaeographical annotation, advanced imaging technologies; including discussions of the magic-specific elements in the text.
 
 ### Seminar readings
 
