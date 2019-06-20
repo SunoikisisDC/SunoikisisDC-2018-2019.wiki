@@ -17,11 +17,8 @@ G. Bodard and F. Naether will summarize briefly the issues in defining magic fro
 Magical texts are collected in a special part of the Trismegistos Database: https://www.trismegistos.org/magic/
 A short introduction into this tool by F. Naether
 
-3. How to digitize magical texts? 
-GB will describe two experiments with the application of various technologies to study magical texts (papyrus and amulet, respectively), incluing EpiDoc markup, translation alignment, Treebanking, image alignment, etc. including discussions of the magic-specific elements in the text.
-
-4. How to digitize magical object?
-GB will discuss case study of particular issues with application of imaging technologies to magical objects, especially curse tablets.
+3. How to digitize magical texts and objects? 
+GB will describe three experiments with the application of various technologies to study magical texts (papyri, amulets, curse tablets), incluing EpiDoc markup, translation alignment, Treebanking, palaeographical annotation, advanced imaging technologies; including discussions of the magic-specific elements in the text.
 
 ### Seminar readings
 
@@ -38,8 +35,8 @@ GB will discuss case study of particular issues with application of imaging tech
 
 ### Essay title
 
-*tba
+* tba
 
 ### Exercise
 
-1. Aligment of an ancient magical text (Greek, Latin, Egyptian; multiligual or with a modern translation) in Ugarit (http://ugarit.ialigner.com/), including relevant metadata and select commentary on magical techniques and commentary. Please contact G. Bodard and F. Naether to discuss your assignment.
+1. Aligment of an ancient magical text (Greek, Latin, Egyptian; multiligual or with a modern translation) in Ugarit (http://ugarit.ialigner.com/), including relevant metadata and select commentary on magical techniques and commentary. Please feel free to contact G. Bodard and F. Naether to discuss your assignment.
