@@ -54,9 +54,11 @@ _Ancient texts and translations_
 * Platão, Apologia de Sócrates, Translation by Carlos Alberto Nunes. João Pessoa: UFPB, 1980.
 * Platão, Apologia de Sócrates, Translation by André Malta. Porto Alegre: LP&M, 2008.  
 
-### Essay title
+### Essay title 
 
-*tba
+1) Try to describe one day at work: What you do, how do you do it and with whom you work in the digital philology, classics or humanities area.
+2) Do you think that digital inclusion projects could affect digital humanities or classics development in your country?
+
 
 ### Exercise
 
