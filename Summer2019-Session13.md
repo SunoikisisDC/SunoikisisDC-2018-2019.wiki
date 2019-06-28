@@ -63,3 +63,5 @@ Do you think that digital inclusion projects would affect digital humanities or 
 Try to describe one day at work: What you do, how do you do it and with whom you work in the digital philology, classics or humanities area? 
 
 Choose passages from Plato'Apology in your own language and in languages that you are familiar with and try to align them to one of the Portuguese translations (available at https://docs.google.com/document/d/14iPtzkFZSozbRvFskXYInT_8Cat5KK4mfHbzspqq-t8/edit?usp=sharing). Describe the decisions you had to make. 
+
+Tools: iAligner <http://ialigner.com>,  Ugarit <http://ugarit.ialigner.com/,  Arethusa for treebanking and Alpheios for alignments @ Perseids Platform <http://perseids.org> 
