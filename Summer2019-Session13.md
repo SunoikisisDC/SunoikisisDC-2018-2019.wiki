@@ -6,7 +6,7 @@ Convenors: Anise Ferreira, Caio Camargo and Michel Reis (Universidade Estadual P
 
 YouTube link: [https://www.youtube.com/watch?v=Gl1uG_TvH0g](https://www.youtube.com/watch?v=Gl1uG_TvH0g)
 
-Slides: [session13_anise](https://drive.google.com/file/d/1O4HdNCXptdHA9ciQF9_Hhvqkf4lExFl8/view?usp=sharing), [session13_michel](https://drive.google.com/file/d/10cl9577BjZfnLBMFeGzGxjgILQvSiGxM/view?usp=sharing),[session13_caio](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/blob/master/Summer2019_Session13_BrazSignLang.pdf)
+Slides: [session13_anise](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/blob/master/Summer2019_Session13_GrcPor_transl_alignments.pdf), [session13_michel](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/blob/master/Summer2019_Session13_DigClasWorkEXMA_Partitur.pdf), [session13_caio](https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/blob/master/Summer2019_Session13_BrazSignLang.pdf)
 
 ### Session outline
 
