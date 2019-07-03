@@ -14,7 +14,14 @@ The Scaife Viewer is a open-source reading environment launched last year for th
 
 ### Session outline
 
-*tba
+* History and Motivation
+* Perseus Scaife UI Tour
+* The Text Pipeline
+* CTS, CapiTainS, and Nautilus
+* Architectural Overview and Technologies Used
+* Beyond Perseus/OGL
+* ATLAS
+* How to Get Involved
 
 ### Links
 
@@ -22,4 +29,3 @@ The Scaife Viewer is a open-source reading environment launched last year for th
 * [Open Greek and Latin](http://opengreekandlatin.org)
 * [Perseus Digital Library Scaife Viewer](https://scaife.perseus.org)
 * [CapiTainS Guidelines](http://capitains.org/pages/guidelines)
-
