@@ -2,7 +2,7 @@
 ## Session 15. The Coptic Scriptorium Project
 Thursday July 11, 17:00 - 18:15 CEST
 
-Convenor: Caroline Schroeder (university of the Pacific)
+Convenor: Caroline Schroeder (University of the Pacific)
 
 YouTube link: [https://www.youtube.com/watch?v=Dym_AbSD25w](https://www.youtube.com/watch?v=Dym_AbSD25w)
 
