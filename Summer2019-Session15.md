@@ -2,7 +2,7 @@
 ## Session 15. The Coptic Scriptorium Project
 Thursday July 11, 17:00 - 18:15 CEST
 
-Convenor: Caroline Schröder (university of the Pacific)
+Convenor: Caroline Schroeder (university of the Pacific)
 
 YouTube link: [https://www.youtube.com/watch?v=Dym_AbSD25w](https://www.youtube.com/watch?v=Dym_AbSD25w)
 
@@ -40,10 +40,3 @@ Coptic Scriptorium is an interdisciplinary project dedicated to the digital and 
 * [https://kellia.uni-goettingen.de/](https://kellia.uni-goettingen.de/)
 * [https://corpling.uis.georgetown.edu/gitdox](https://corpling.uis.georgetown.edu/gitdox)
 
-### Essay title
-
-*tba
-
-### Exercise
-
-*tba
