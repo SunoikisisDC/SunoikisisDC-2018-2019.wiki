@@ -23,14 +23,14 @@ Coptic Scriptorium is an interdisciplinary project dedicated to the digital and 
 
 ### Seminar readings:
 
-* Schroeder, Caroline T. and Amir Zeldes. “Raiders of the Lost Corpus.” Digital Humanities Quarterly 10.2 (2016)  
-* Zeldes, Amir, and Caroline T. Schroeder. “Computational Methods for Coptic: Developing and Using Part-of-Speech Tagging for Digital Scholarship in the Humanities” Digital Studies in the Humanities 30, suppl. 1 (2015): i164-i176 
+* [Schroeder, Caroline T. and Amir Zeldes. “Raiders of the Lost Corpus.” Digital Humanities Quarterly 10.2 (2016)](http://www.digitalhumanities.org/dhq/vol/10/2/000247/000247.html)
+* [Zeldes, Amir, and Caroline T. Schroeder. “Computational Methods for Coptic: Developing and Using Part-of-Speech Tagging for Digital Scholarship in the Humanities” Digital Studies in the Humanities 30, suppl. 1 (2015): i164-i176](http://dsh.oxfordjournals.org/content/30/suppl_1/i164.article-info)
 
 ### Further readings:
 
-* Feder, Frank et al., "A Linked Coptic Dictionary Online." Proceedings of the Second Joint SIGHUM Workshop on Computational Linguistics for Cultural Heritage, Social Sciences, Humanities and Literature. 2018
-* Schroeder, Caroline T. "The Digital Humanities as Cultural Capital: Implications for Biblical and Religious Studies,” Journal of Religion, Media, and Digital Culture 5:1 (2016)
-* Zeldes, Amir and Caroline T. Schroeder. "An NLP Pipeline for Coptic." Proceedings of the Second Joint SIGHUM Workshop on Computational Linguistics for Cultural Heritage, Social Sciences, Humanities and Literature. 2017
+* [Feder, Frank et al., "A Linked Coptic Dictionary Online." Proceedings of the Second Joint SIGHUM Workshop on Computational Linguistics for Cultural Heritage, Social Sciences, Humanities and Literature. 2018](https://www.aclweb.org/anthology/W18-4502)
+* [Schroeder, Caroline T. "The Digital Humanities as Cultural Capital: Implications for Biblical and Religious Studies,” Journal of Religion, Media, and Digital Culture 5:1 (2016)](https://brill.com/view/journals/rmdc/5/1/article-p21_21.xml)
+* [Zeldes, Amir and Caroline T. Schroeder. "An NLP Pipeline for Coptic." Proceedings of the Second Joint SIGHUM Workshop on Computational Linguistics for Cultural Heritage, Social Sciences, Humanities and Literature. 2017](https://www.aclweb.org/anthology/W16-2119)
 
 ### Links:
 
