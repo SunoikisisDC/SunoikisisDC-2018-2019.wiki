@@ -34,11 +34,11 @@ Coptic Scriptorium is an interdisciplinary project dedicated to the digital and 
 
 ### Links:
 
-[https://copticscriptorium.org/](https://copticscriptorium.org/)
-[https://github.com/CopticScriptorium](https://github.com/CopticScriptorium)
-[https://coptic-dictionary.org/](https://coptic-dictionary.org/)
-[https://kellia.uni-goettingen.de/](https://kellia.uni-goettingen.de/)
-[https://corpling.uis.georgetown.edu/gitdox](https://corpling.uis.georgetown.edu/gitdox)
+* [https://copticscriptorium.org/](https://copticscriptorium.org/)
+* [https://github.com/CopticScriptorium](https://github.com/CopticScriptorium)
+* [https://coptic-dictionary.org/](https://coptic-dictionary.org/)
+* [https://kellia.uni-goettingen.de/](https://kellia.uni-goettingen.de/)
+* [https://corpling.uis.georgetown.edu/gitdox](https://corpling.uis.georgetown.edu/gitdox)
 
 ### Essay title
 
