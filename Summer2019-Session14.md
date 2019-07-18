@@ -4,9 +4,9 @@ Thursday July 4, 17:00 - 18:15 CEST
 
 Convenor: James Tauber (Eldarion) 
 
-YouTube link: [https://www.youtube.com/watch?v=Jp_99HL-Ymg](https://www.youtube.com/watch?v=Jp_99HL-Ymg)
+YouTube link: <https://www.youtube.com/watch?v=Jp_99HL-Ymg>
 
-Slides: 
+Slides: <https://github.com/SunoikisisDC/SunoikisisDC-2018-2019/blob/master/Summer2019_Session14_Scaife.pdf>
 
 ### Session description
 
