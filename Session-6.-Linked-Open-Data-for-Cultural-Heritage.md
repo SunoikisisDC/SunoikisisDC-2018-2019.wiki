@@ -16,7 +16,7 @@
 
 ### Required reading
 
-* Bodard, G., Cayless, H., Depauw, M., Isaksen, L., Lawrence, F., & Rahtz, S. (2017). Standards for networking ancient person data: digital approaches to problems in prosopographical space. Available: https://journals.ub.uni-heidelberg.de/index.php/dco/article/viewFile/37975/35966
+* Bodard, G., Cayless, H., Depauw, M., Isaksen, L., Lawrence, F., & Rahtz, S. (2017). Standards for networking ancient person data: digital approaches to problems in prosopographical space. Available: http://dx.doi.org/10.11588/dco.2017.0.37975
 * Noble, Keir, *Against Linked Open Data* (2017). Available: https://medium.com/@drkeir/against-linked-open-data-502a53b62fb7
 
 ### Further reading
